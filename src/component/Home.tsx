@@ -12,6 +12,7 @@ import logo from "../assets/facebook-bg-png.png";
 import { Star } from 'lucide-react';
 import {useState } from 'react';
 import { Link } from 'react-router-dom'
+import OurProducts from './OurProducts';
 
 
 const services = [
@@ -171,6 +172,7 @@ function calculate(){
             ))}
         </div>
     </section>
+    <OurProducts />
 
 <br/>
 
