@@ -1,4 +1,4 @@
-import bgVideo from "../assets/BGWEB.mp4";
+import heroImage from "../assets/commercial.jpg";
 import image1 from "../assets/image1.jpg";
 import image2 from "../assets/ate-vi1.jpg";
 import image3 from "../assets/ian.jpg";
@@ -104,9 +104,12 @@ function calculate(){
     return(
 <>
     <div className="relative overflow-hidden min-h-screen lg:h-250 w-full">
-            <video id="Home" className="absolute inset-0 h-full w-full object-cover" src={bgVideo} 
-                autoPlay muted loop playsInline>
-            </video>
+        <img
+            className="absolute inset-0 h-full w-full object-cover"
+            src={heroImage}
+            alt="Solar panel installation ng Suntastic Solar Corp"
+            fetchPriority="high"
+        />
             <div className="absolute inset-0 bg-black/60" />
             
             <div className="relative min-h-screen lg:min-h-0 lg:h-full z-10 flex flex-col justify-center items-center text-center px-4">
