@@ -5,7 +5,7 @@ import logo from "../assets/facebook-bg-png.png";
 import residential from "../assets/residential.jpg";
 import image3 from "../assets/image3.jpg";
 import ian from "../assets/ian.jpg";
-import ianiarshot from "../assets/ianarshot.jpg";
+import ianiarshot from "../assets/ianairshot.jpg";
 import image2 from "../assets/2.jpg";
 import bulacan from "../assets/bulacan.jpg";
 import bulacan2 from "../assets/bulacan2.jpg";
