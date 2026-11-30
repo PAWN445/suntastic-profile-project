@@ -32,7 +32,7 @@ function OurProducts(){
             <div className="mx-auto mt-10 grid max-w-6xl gap-8 md:grid-cols-3">
                 {products.map((product) => (
                     <div key={product.title} className="flex flex-col items-center rounded-xl border-t-4 border-green-600 bg-white p-8 shadow">
-                        <product.icon className="h-12 w-12 text-amber-500" />
+                        <product.icon className="h-12 w-12 text-green-700" />
                         <h3 className="mt-4 text-2xl font-bold">{product.title}</h3>
                         <p className="mt-3 mb-6 text-gray-600">{product.description}</p>
                         {product.highlight && (
