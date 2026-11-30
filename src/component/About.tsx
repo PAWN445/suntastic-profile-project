@@ -87,15 +87,11 @@ function About(){
                 <p className="text-sm text-gray-600">Our clients' success and satisfaction are at the heart of every project we undertake.</p>
             </div>
         </div>
-        <div className='flex flex-row gap-4 relative overflow-hidden items-center h-100 w-full'>
-            <WhyChooseUs />
-        </div>
-
-
-
-
-
-              <div className="bg-green-800 w-full h-100 text-white p-8">
+        
+        <WhyChooseUs />
+        
+        
+        <div className="bg-green-800 w-full h-100 text-white p-8">
         <div className="flex flex-row justify-around items-center align-center my-auto">
             <div className="flex flex-col">
                 <img className="w-auto h-50" src={logo} alt="logo here" />
