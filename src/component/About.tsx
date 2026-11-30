@@ -63,36 +63,28 @@ function About(){
         
         <div className='flex flex-row  gap-4 justify-center items-stretch max-w-6xl mx-auto'>
             <div className='text-center items-center'>
-                <h2 className='font-semibold mb-2'>S – Sustainable</h2>
-                <p className="text-sm text-gray-600">We believe that by 
-                providing solar to every 
-                Filipino, we can help the 
-                environment, the 
-                community, and the country 
-                while remaining profitable.</p>
+                <h2 className='font-semibold mb-2'>INTEGRITY</h2>
+                <p className="text-sm text-gray-600">We operate with honesty, transparency, accountability and ethical standards in everything we do and in all our dealings.</p>
             </div>
             <div className="w-px bg-gray-300 self-stretch" />
            <div className='text-center h-50'>
-                <h2 className='font-semibold mb-2'>O – One Team</h2>
-                <p className="text-sm text-gray-600">We are committed, guided by our values and vision, to bring the best experience, engineering, installation, and after-sales service to our customers.</p>
+                <h2 className='font-semibold mb-2'>INNOVATION</h2>
+                <p className="text-sm text-gray-600">We embrace new technologies and creative solutions to deliver the best solar systems.</p>
             </div>
             <div className="w-px bg-gray-300 self-stretch" />
             <div className='text-center h-50'>
-                <h2 className='font-semibold mb-2'>L – Leadership</h2>
-                <p className="text-sm text-gray-600">We empower our team to make important decisions and improvements to drive our company as the leader in the industry.</p>
+                <h2 className='font-semibold mb-2'>EXCELLENCE</h2>
+                <p className="text-sm text-gray-600">We maintain the highest standards in quality, workmanship, and professional service.</p>
             </div>
             <div className="w-px bg-gray-300 self-stretch" />
             <div className='flex flex-col text-center text-balance'>
-                <h2 className='font-semibold mb-2'>A – Above and Beyond</h2>
-                <p className="text-sm text-gray-600">We strive to exceed every 
-                    expectation and provide  
-                    unmatched customer  
-                    satisfaction.</p>
+                <h2 className='font-semibold mb-2'>SUSTAINABILITY</h2>
+                <p className="text-sm text-gray-600">We are committed to protecting the environment through clean, renewable solar energy.</p>
             </div>
             <div className="w-px bg-gray-300 self-stretch" />
             <div className='text-center'>
-                <h2 className='font-semibold m-2 mb-2'>R – Reliability</h2>
-                <p className="text-sm text-gray-600">We partner with proven brands and hire the best engineers in the industry, making sure our customers can reap the benefits of solar for decades.</p>
+                <h2 className='font-semibold m-2 mb-2'>CUSTOMER SATISFACTION</h2>
+                <p className="text-sm text-gray-600">Our clients' success and satisfaction are at the heart of every project we undertake.</p>
             </div>
         </div>
         <div className='flex flex-row gap-4 relative overflow-hidden items-center h-100 w-full'>
