@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import Footer from "./Footer";
 import promoImage from "../assets/nopromo.png";
 import logo from "../assets/facebook-bg-png.png";
 import residential from "../assets/residential.jpg";
@@ -115,7 +115,7 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
             >
                 <div className="relative bg-black">
                     <img
-                        className="h-[60vh] w-full object-contain"
+                        className="h-[50vh] md:h-[60vh] w-full object-contain"
                         src={project.images[index]}
                         alt={`${project.title} photo ${index + 1}`}
                     />
@@ -172,7 +172,7 @@ function Projects() {
 
     return (
         <>
-            <section className="w-full min-h-200 bg-gray-900 px-6 py-16 text-white">
+            <section className="w-full min-h-200 bg-gray-900 px-6 pt-32 pb-16 text-white md:pt-44">
                 {projects.length === 0 ? (
                     <div className="flex flex-col items-center justify-center text-center">
                         <img className="h-64 object-contain" src={promoImage} alt="" />
@@ -248,52 +248,7 @@ function Projects() {
                 <ProjectModal project={selected} onClose={() => setSelected(null)} />
             )}
 
-            <footer className="w-full bg-green-800 p-8 text-white">
-                <div className="flex flex-col items-center justify-around gap-8 md:flex-row">
-                    <div className="flex flex-col">
-                        <img className="h-50 w-auto object-contain" src={logo} alt="Suntastic Solar Corp logo" />
-                        <p className="max-w-sm text-balance">
-                            Suntastic Solar Corp is a construction company specializing in
-                            solar power technology. Our team of experts is dedicated to
-                            finding the solar solution that's right for you. Contact us for
-                            a free consultation.
-                        </p>
-                    </div>
-
-                    <div className="flex flex-col gap-4">
-                        <h6>LINKS</h6>
-                        <ul className="flex flex-col">
-                            {[
-                                ["/", "Home"],
-                                ["/about", "About"],
-                                ["/projects", "Our Projects"],
-                                ["/contact", "Contact Us"],
-                            ].map(([to, label]) => (
-                                <li key={to}>
-                                    <Link to={to} className="transition-colors hover:text-green-400">
-                                        {label}
-                                    </Link>
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-
-                    <div className="flex flex-col gap-4">
-                        <h6>CONTACT INFORMATION</h6>
-                        <address className="text-balance not-italic">
-                            1053 Zapote Rd,<br />
-                            Caloocan City, Philippines<br />
-                            near Wadfow Ammena Construction Supplies Trading
-                        </address>
-                        <p className="break-all">suntasticsolarcorporation@gmail.com</p>
-                    </div>
-
-                    <div className="flex flex-col gap-4">
-                        <h6>CONNECT WITH US!</h6>
-                        <p>Phone No: 02 8641-6976</p>
-                    </div>
-                </div>
-            </footer>
+            <Footer />
         </>
     );
 }

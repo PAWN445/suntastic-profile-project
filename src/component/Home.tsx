@@ -8,7 +8,7 @@ import commercial from "../assets/commercial.jpg";
 import industrial from "../assets/industrial.jpg";
 import bgcal from "../assets/bg-cal.jpg";
 import testimonial from "../assets/testimony-bg.jpg";
-import logo from "../assets/facebook-bg-png.png";
+import Footer from "./Footer";
 import { Star } from 'lucide-react';
 import {useState } from 'react';
 import { Link } from 'react-router-dom'
@@ -103,30 +103,29 @@ function calculate(){
 }
     return(
 <>
-    <div className="relative overflow-hidden h-250 w-full">
+    <div className="relative overflow-hidden min-h-screen lg:h-250 w-full">
             <video id="Home" className="absolute inset-0 h-full w-full object-cover" src={bgVideo} 
                 autoPlay muted loop playsInline>
             </video>
             <div className="absolute inset-0 bg-black/60" />
             
-            <div className="relative h-full z-10 flex flex-col justify-center items-center text-center">
-            <h1 className="text-5xl font-bold text-white mb-4">SUNTASTIC SOLAR CORP</h1>
-            <p className="text-2xl font-regular text-white mb-4">Empowering Your Future with <span className="text-green-500">Clean Energy.</span></p>
-            <div className="flex flex-row">
+            <div className="relative min-h-screen lg:min-h-0 lg:h-full z-10 flex flex-col justify-center items-center text-center px-4">
+            <h1 className="text-3xl md:text-5xl font-bold text-white mb-4">SUNTASTIC SOLAR CORP</h1>
+            <p className="text-lg md:text-2xl font-regular text-white mb-4">Empowering Your Future with <span className="text-green-500">Clean Energy.</span></p>
+            <div className="flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row">
                  <button onClick={() => window.location.href = '/contact'} className="bg-green-700 text-white py-2 px-10 rounded-full transition duration-300">Free Consultation</button>
-                 <button onClick={() => window.location.href = '/contact'} className="bg-white text-green-700 py-2 px-10 rounded-full border border-green-700 ml-4 transition duration-300">Free Ocular Site Visit</button>
+                 <button onClick={() => window.location.href = '/contact'} className="bg-white text-green-700 py-2 px-10 rounded-full border border-green-700 transition duration-300">Free Ocular Site Visit</button>
             </div>
             </div>
     </div>
-    <div className="relative justify-around flex flex-row overflow-hidden h-150 w-full bg-stone-50">
-        <div className="flex-row">
+    <div className="relative flex w-full flex-col items-center justify-around gap-8 overflow-hidden bg-stone-50 px-6 py-10 lg:flex-row">
+        <div className="w-full max-w-xl">
             <h1 className="text-green-700 font-bold py-4">Our Vision</h1>
-            <h1 className="text-5xl font-bold mb-4 py-4">Solar to Every Filipino</h1>
-            <p className="py-4">Suntastic Solar Corporation provides innovative solar energy solutions for residential, commercial, <br/>
-            and industrial applications across the Philippines.</p>
+            <h1 className="text-3xl md:text-5xl font-bold mb-4 py-4">Solar to Every Filipino</h1>
+            <p className="py-4">Suntastic Solar Corporation provides innovative solar energy solutions for residential, commercial, and industrial applications across the Philippines.</p>
         <button className="bg-green-700 py-2 px-10 rounded text-white">Message Us Now</button>
         
-        <div className=" text-center flex flex-row justify-around bg-green-700 gap-2 my-4 p-5 text-white rounded-xl">
+        <div className=" text-center grid grid-cols-1 sm:grid-cols-3 bg-green-700 gap-2 my-4 p-5 text-white rounded-xl">
             <div className="">
                 <h1 className="font-black text-2xl">5+</h1><br/>
                 <h3 className="font-medium text-base">Successful<br/> Installations</h3>
@@ -141,7 +140,7 @@ function calculate(){
             </div>
         </div>
         </div>
-        <div className="relative w-150 h-125">
+        <div className="relative hidden h-125 w-150 shrink-0 lg:block">
                 <div className="absolute top-0 left-0 w-[320px] h-70 rounded-xl border-2 border-yellow-500 overflow-hidden shadow-xl -rotate-3 z-10 mt-10">
                     <img className="w-full h-full object-cover" src={image1} alt="image-1" />
                 </div>
@@ -179,50 +178,48 @@ function calculate(){
 
 <br/>
 
-      <div className="relative flex justify-center items-center overflow-hidden h-200 w-full my-8">
+      <div className="relative flex justify-center items-center overflow-hidden min-h-200 w-full my-8 px-4 py-10">
         <img className="absolute inset-0 w-full h-full object-cover" src={bgcal} alt="background calculator" />
         <div className="absolute inset-0 bg-black/60" />
 
         {/* Cards container — flex row, side by side */}
-        <div className="relative z-10 flex flex-row gap-6">
+        <div className="relative z-10 flex w-full max-w-7xl flex-col items-center justify-center gap-6 lg:flex-row">
 
           {/* Left Card */}
-          <div className="bg-white flex flex-col w-120 h-150 rounded-2xl p-6">
+          <div className="bg-white flex w-full max-w-120 flex-col rounded-2xl p-6">
             <h2>Average Electric Bill</h2>
             <input className="border mt-2 p-2 rounded-xl" type="text" value={bill} onChange={(e) => setBill(e.target.value)} placeholder="Type Electric bill here" />
             <button className="bg-green-800 rounded-xl p-1.5 text-white mt-2" onClick={calculate}>Calculate</button>
-            <div className="flex flex-row justify-center gap-4 p-6 w-full">
-            <div className="flex flex-col gap-2 text-center">
+            <div className="flex flex-row justify-center gap-4 py-6 sm:px-6 w-full">
+            <div className="flex w-full min-w-0 flex-col gap-2 text-center">
                 <h1 className="text-2xl font-bold">#BawasBill</h1>
                 <p>System Size</p>
-                <input className="border-gray-600 bg-gray-200 rounded p-2 w-full" type="text" value={cal} disabled />
+                <input className="border-gray-600 bg-gray-200 rounded p-2 w-full min-w-0" type="text" value={cal} disabled />
                 <p>Number of Panels</p>
-                <input className="border-gray-600 bg-gray-200 rounded p-2" type="text" value={totalPanels} disabled />
+                <input className="border-gray-600 bg-gray-200 rounded p-2 w-full min-w-0" type="text" value={totalPanels} disabled />
                 <p>Estimated monthly savings*</p>
-                <input className="border-gray-600 bg-gray-200 rounded p-2" type="text" value={totalSave} disabled />
+                <input className="border-gray-600 bg-gray-200 rounded p-2 w-full min-w-0" type="text" value={totalSave} disabled />
             </div>
             </div>
           </div>
 
           {/* Right Card */}
-          <div className="flex flex-col w-200 h-100 rounded-2xl p-6 text-white justify-center gap-6">
-            <h1 className="font-bold text-5xl"><span className="text-green-700">Install</span> <span className="text-yellow-500">Now!!</span><br/><span> Pay Later Soon</span></h1>
-            <p>We’ve partnered with the top banks and trusted financing institutions in the <br/>
-                 Philippines. We want to make solar energy be more accessible to every Filipino by<br/>
-                  offering various payment schemes and financing options.</p>
-                  <button className="bg-green-800 rounded-xl p-2 text-white mt-2 w-80">Message Us Now</button>
+          <div className="flex w-full max-w-200 flex-col rounded-2xl sm:p-6 text-white justify-center gap-6">
+            <h1 className="font-bold text-3xl md:text-5xl"><span className="text-green-700">Install</span> <span className="text-yellow-500">Now!!</span><br/><span> Pay Later Soon</span></h1>
+            <p>We’ve partnered with the top banks and trusted financing institutions in the Philippines. We want to make solar energy be more accessible to every Filipino by offering various payment schemes and financing options.</p>
+                  <button className="bg-green-800 rounded-xl p-2 text-white mt-2 w-full max-w-80">Message Us Now</button>
           </div>
 
         </div>
       </div>
       <FeaturedProjects />
-      <div className="relative flex flex-col w-full h-135 overflow-hidden">
-        <img className="absolute inset-0 w-full object-cover" src={testimonial} alt="testimonialbackground" />
-        <div className="absolute inset-0 bg-black/60 h-135" />
-        <h1 className="relative z-10 text-white text-center font-bold text-4xl py-20">What our customers say about us</h1>
+      <div className="relative flex w-full flex-col overflow-hidden pb-10">
+        <img className="absolute inset-0 h-full w-full object-cover" src={testimonial} alt="testimonialbackground" />
+        <div className="absolute inset-0 bg-black/60" />
+        <h1 className="relative z-10 text-white text-center font-bold text-2xl md:text-4xl px-4 py-12 md:py-20">What our customers say about us</h1>
         
-        <div className="relative z-10 flex flex-row justify-around text-white text-center py-10 items-center">
-          <div className="w-120 text-balance">
+        <div className="relative z-10 flex flex-col md:flex-row justify-around text-white text-center py-6 items-center gap-8">
+          <div className="w-full max-w-120 px-4 text-balance">
             <div className="flex flex-row justify-center gap-2 pb-1">
               <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
               <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
@@ -265,46 +262,7 @@ function calculate(){
           <button className="relative z-10 w-50 mx-auto bg-green-700 text-white p-4 rounded-xl">Message us now</button>
       </div>
 
-      <div className="bg-green-800 w-full h-100 text-white p-8">
-        <div className="flex flex-row justify-around items-center align-center my-auto">
-            <div className="flex flex-col">
-                <img className="w-auto h-50" src={logo} alt="logo here" />
-                <h6 className="text-balance">
-                    Suntastic Solar Corp is an Construction company<br/>
-                    specializing in solar power technology. Our team of experts <br/>
-                    is dedicated to finding the solar solution that's right for <br/>
-                    you. Contact us for a free consultation.
-                </h6>
-            </div>
-            <div className="flex flex-col gap-4">
-                <h6>Links</h6>
-                <ul className="flex flex-col">
-                    <Link to="/" className="hover:text-green-400 transition-colors">Home</Link>
-                    <Link to="/about" className="hover:text-green-400 transition-colors">About</Link>
-                    <Link to="/projects" className="hover:text-green-400 transition-colors">Our Projects</Link>
-                    <Link to="/contact" className="hover:text-green-400 transition-colors">Contact Us</Link>
-                </ul>
-            </div>
-            <div className="flex flex-col gap-4">
-                <h6>CONTACT INFORMATION</h6>
-                <h6 className="text-balance">
-                    1053 Zapote rd,<br/>
-                    Caloocan City, Philippines <br/>
-                    near at wadfow ammena construction supplies trading
-                </h6>
-                <p>suntasticsolarcorporation@gmail.com</p>
-            </div>
-        
-            <div className="flex flex-col gap-4">
-                <h6>CONNECT WITH US!</h6>
-                <div className="flex flex-row">
-                </div>
-                <p>
-                    Phone No : 02 8641 6976 | 0969 018 6025 <br/>
-                </p>
-            </div>
-        </div>
-      </div>
+      <Footer />
 </>
     );
 }
