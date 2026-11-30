@@ -44,13 +44,16 @@ function About(){
         <div className='flex flex-row justify-center m-20 text-center text-balance'>
             <div className='flex flex-col m-4 gap-2 justify-center'>
                 <h1 className='font-bold text-green-700 text-3xl'>Our Mission</h1>
-                <p className='text-balance'>To advocate solar power and accelerate the Philippines’ <br/>
+                <p className='text-balance'>To be the leading renewable energy provider in the Philippines, bringing sustainable solar solutions to every home, business, and community — making clean energy accessible and affordable for all.
+                    To advocate solar power and accelerate the Philippines’ <br/>
                      transition to a renewable energy center in the world.</p>
             </div>
 
             <div className='flex flex-col m-4 gap-2'>
                 <h1 className='font-bold text-green-700 text-3xl'>Our Vision</h1>
-                <p className='text-balance'>A better future where the Philippines uses solar energy <br/>
+                <p className='text-balance'>
+                    To deliver high-quality, affordable, and reliable solar energy systems through professional installation, excellent customer service, and continuous innovation — while building long-term partnerships with every client we serve.
+                    A better future where the Philippines uses solar energy <br/>
                 which is sustainable, less expensive, and clean.</p>
             </div>
         </div>
