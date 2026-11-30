@@ -14,6 +14,7 @@ import {useState } from 'react';
 import { Link } from 'react-router-dom'
 import OurProducts from './OurProducts';
 import InstallationProcess from './InstallationProcess';
+import FeaturedProjects from "./FeatureProject";
 
 
 const services = [
@@ -214,55 +215,7 @@ function calculate(){
 
         </div>
       </div>
-        <div className="text-center p-6">
-            <h1 className="font-semibold text-2xl py-4">SUNTASTIC SOLAR CORP</h1>
-            <h1 className="font-bold text-2xl">FEATURES PROJECTS</h1>
-        </div>
-      <div className="bg-white w-full h-200 flex flex-row gap-2 justify-around">
-        <div className="flex flex-row gap-4 w-350 text-balance">
-            <div className="bg-white border border-black rounded-xl w-150 h-180 text-center mx-auto">
-                <img className="rounded-3xl p-4 object-cover" src={image1} alt="project-1" />
-                <h1 className="font-bold">Sir Karl</h1>
-                <h6 className="font-semibold">6kWp Hybrid System</h6>
-                <p className="py-2">Location: <span className="font-semibold">Caloocan City</span><br/>
-                Brief Overview of the Project: <span className="font-semibold">Optimizing Energy<br/>
-                Generation and Savings</span><br/>
-                Panels installed: <span className="font-semibold">12 x 715W Solar Panels</span><br/>
-                Potential Monthly Savings: <span className="font-semibold">P8,700 – P10,200</span>
-                </p>
-                <button className="bg-green-700 text-white p-2 rounded-sm">Learn More</button>
-            </div>
-
-{/*
-            <div className="bg-white border border-black rounded-xl w-150 h-150 text-center">
-                <img className="rounded-3xl p-4 object-cover w-full" src={logo} alt="project-1" />
-                <h1 className="font-bold">Suntastic Solar Corp</h1>
-                <h6 className="font-semibold">Suntastic Solar Corp</h6>
-                <p className="py-2">Location: <span className="font-semibold">Suntastic Solar Corp</span><br/>
-                Brief Overview of the Project: <span className="font-semibold">Suntastic Solar Corp<br/>
-                Suntastic Solar Corp</span><br/>
-                Panels installed: <span className="font-semibold">Suntastic Solar Corp</span><br/>
-                Potential Monthly Savings: <span className="font-semibold">Suntastic Solar Corp</span>
-                </p>
-                <button className="bg-green-700 text-white p-2 rounded-sm">Learn More</button>
-            </div>
-
-
-            <div className="bg-white border border-black rounded-xl w-150 h-150 text-center">
-                <img className="rounded-3xl p-4 object-cover w-full" src={logo} alt="project-1" />
-                <h1 className="font-bold">Suntastic Solar Corp</h1>
-                <h6 className="font-semibold">Suntastic Solar Corp</h6>
-                <p className="py-2">Location: <span className="font-semibold">Suntastic Solar Corp</span><br/>
-                Brief Overview of the Project: <span className="font-semibold">Suntastic Solar Corp<br/>
-                Suntastic Solar Corp</span><br/>
-                Panels installed: <span className="font-semibold">Suntastic Solar Corp</span><br/>
-                Potential Monthly Savings: <span className="font-semibold">Suntastic Solar Corp</span>
-                </p>
-                <button className="bg-green-700 text-white p-2 rounded-sm">Learn More</button>
-            </div>
-            */}
-        </div>
-      </div>
+      <FeaturedProjects />
       <div className="relative flex flex-col w-full h-135 overflow-hidden">
         <img className="absolute inset-0 w-full object-cover" src={testimonial} alt="testimonialbackground" />
         <div className="absolute inset-0 bg-black/60 h-135" />
