@@ -10,7 +10,7 @@ import bulacan from "../assets/bulacan.jpg";
 import bulacan2 from "../assets/bulacan2.jpg";
 import delrayph2 from "../assets/delrayph2.jpg";
 import delray2ph22 from "../assets/delray2ph22.jpg";
-import ianshot from "../assets/2.jpg";
+import ianshot from "../assets/ianairshot.jpg";
 import atevi from "../assets/ate-vi1.jpg";
 import atevi2 from "../assets/atevi2.jpg";
 
