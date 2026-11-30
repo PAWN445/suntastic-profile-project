@@ -1,8 +1,8 @@
 import bgcal from '../assets/bg-cal.jpg'
 import image4 from '../assets/image4.jpg'
-import image7 from '../assets/image7.jpg'
 import { Link } from 'react-router-dom'
 import logo from "../assets/facebook-bg-png.png";
+import WhyChooseUs from './WhyChooseUs';
 
 
 function About(){
@@ -88,52 +88,7 @@ function About(){
             </div>
         </div>
         <div className='flex flex-row gap-4 relative overflow-hidden items-center h-100 w-full'>
-                <img className='absolute inset-0 h-100 w-full object-cover' src={image7} alt="image7 ito" />
-            <div className="absolute inset-0 bg-black/70" />
-            <div className='relative flex flex-col z-10 justify-around gap-4 px-24 w-1/2'>
-                <h1 className='text-2xl font-bold text-white'>The Reasons That You Should go for<br/> 
-                <span className='text-green-500'>Suntastic Solar Corp</span></h1>
-                <p className='text-white text-balance'>
-                    Our team has extensive experience in the solar industry and is well-equipped <br/> 
-                    to handle projects of all sizes and complexities. We use only the highest quality<br/> 
-                    solar panels, inverters, and other equipment, ensuring that our systems are reliable and long-lasting.
-                </p>
-                <button className='bg-green-700 py-2 text-white m-0 w-32 px-4'>Learn More</button>
-            </div>
-            
-            <div className='relative flex flex-col z-10 justify-around gap-6 px-12 w-1/2'>
-
-            <div className='flex flex-row items-start gap-6'>
-                <h1 className='text-4xl font-bold text-amber-500 w-40 shrink-0'>3 Month</h1>
-                <div className='flex flex-col'>
-                <h2 className='text-xl font-bold text-amber-500'>Industry Experience</h2>
-                <p className='text-white text-sm text-balance'>
-                    We are a experienced company who provides reliable solar solutions and excellent customer service.
-                </p>
-                </div>
-            </div>
-
-            <div className='flex flex-row items-start gap-6'>
-                <h1 className='text-4xl font-bold text-green-500 w-40 shrink-0'>1</h1>
-                <div className='flex flex-col'>
-                <h2 className='text-xl font-bold text-green-500'>Solar Installations</h2>
-                <p className='text-white text-sm text-balance'>
-                    We have installed a total of 6kilo Watts of solar power set up from Caloocan.
-                </p>
-                </div>
-            </div>
-
-            <div className='flex flex-row items-start gap-6'>
-                <h1 className='text-4xl font-bold text-white w-40 shrink-0'>1</h1>
-                <div className='flex flex-col'>
-                <h2 className='text-xl font-bold text-white'>Successful Installations</h2>
-                <p className='text-white text-sm text-balance'>
-                    We pride ourselves on providing excellent, fast and reliable customer service to our happy and satisfied clients.
-                </p>
-                </div>
-            </div>
-
-            </div>
+            <WhyChooseUs />
         </div>
 
 
