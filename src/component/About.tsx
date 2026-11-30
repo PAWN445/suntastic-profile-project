@@ -1,5 +1,5 @@
 import bgcal from '../assets/bg-cal.jpg'
-import image4 from '../assets/image4.jpg'
+import image4 from '../assets/ianairshot.jpg'
 import { Link } from 'react-router-dom'
 import logo from "../assets/facebook-bg-png.png";
 import WhyChooseUs from './WhyChooseUs';
