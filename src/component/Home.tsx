@@ -3,6 +3,7 @@ import image1 from "../assets/image1.jpg"
 import image2 from "../assets/ate-vi1.jpg"
 import image3 from "../assets/ian.jpg"
 import image6 from "../assets/image6.jpg"
+import ian from "../assets/ian.jpg"
 import residential from "../assets/residential.jpg"
 import commercial from "../assets/commercial.jpg"
 import industrial from "../assets/industrial.jpg"
@@ -35,7 +36,7 @@ const services = [
     },
     {
         title: "Hybrid Systems",
-        image: image1,
+        image: ian,
         description:
             "Solar + battery for continuous, reliable power supply.",
     },
