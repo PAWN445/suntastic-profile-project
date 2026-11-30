@@ -267,7 +267,6 @@ function Projects() {
                                 ["/", "Home"],
                                 ["/about", "About"],
                                 ["/projects", "Our Projects"],
-                                ["/why-solar", "Why Solar"],
                                 ["/contact", "Contact Us"],
                             ].map(([to, label]) => (
                                 <li key={to}>

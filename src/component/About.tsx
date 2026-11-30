@@ -108,7 +108,6 @@ function About(){
                     <Link to="/" className="hover:text-green-400 transition-colors">Home</Link>
                     <Link to="/about" className="hover:text-green-400 transition-colors">About</Link>
                     <Link to="/projects" className="hover:text-green-400 transition-colors">Our Projects</Link>
-                    <Link to="/why-solar" className="hover:text-green-400 transition-colors">Why Solar</Link>
                     <Link to="/contact" className="hover:text-green-400 transition-colors">Contact Us</Link>
                 </ul>
             </div>
