@@ -6,8 +6,7 @@ import ian from "../assets/ian.jpg";
 import residential from "../assets/residential.jpg";
 import commercial from "../assets/commercial.jpg";
 import industrial from "../assets/industrial.jpg";
-import bgcal from "../assets/bg-cal.jpg";
-import testimonial from "../assets/testimony-bg.jpg";
+import testimonial from "../assets/forbg.jpeg";
 import Footer from "./Footer";
 import { Star } from 'lucide-react';
 import {useState } from 'react';
@@ -182,7 +181,7 @@ function calculate(){
 <br/>
 
       <div className="relative flex justify-center items-center overflow-hidden min-h-200 w-full my-8 px-4 py-10">
-        <img className="absolute inset-0 w-full h-full object-cover" src={bgcal} alt="background calculator" />
+        <img className="absolute inset-0 w-full h-full object-cover" src={industrial} alt="background calculator" />
         <div className="absolute inset-0 bg-black/60" />
 
         {/* Cards container — flex row, side by side */}
