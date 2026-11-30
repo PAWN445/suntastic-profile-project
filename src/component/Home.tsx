@@ -2,9 +2,10 @@ import bgVideo from "../assets/BGWEB.mp4";
 import image1 from "../assets/image1.jpg"
 import image2 from "../assets/ate-vi1.jpg"
 import image3 from "../assets/ian.jpg"
-import image4 from "../assets/bulacan.jpg"
-import image5 from "../assets/2.jpg"
 import image6 from "../assets/image6.jpg"
+import residential from "../assets/residential.jpg"
+import commercial from "../assets/commercial.jpg"
+import industrial from "../assets/industrial.jpg"
 import bgcal from "../assets/bg-cal.jpg";
 import testimonial from "../assets/testimony-bg.jpg";
 import logo from "../assets/facebook-bg-png.png";
@@ -12,22 +13,23 @@ import { Star } from 'lucide-react';
 import {useState } from 'react';
 import { Link } from 'react-router-dom'
 
+
 const services = [
     {
         title: "Residential Solar",
-        image: image4,
+        image: residential,
         description:
             "Rooftop solar for homes, reducing electricity bills and carbon footprint while increasing energy independence.",
     },
     {
         title: "Commercial Solar",
-        image: image5,
+        image: commercial,
         description:
             "Solar systems for offices, malls and businesses.",
     },
     {
         title: "Industrial Solar",
-        image: image6,
+        image: industrial,
         description:
             "Large-scale installations for factories and plants.",
     },
