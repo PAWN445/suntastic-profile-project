@@ -216,7 +216,7 @@ function calculate(){
       </div>
       <FeaturedProjects />
       <div className="relative flex w-full flex-col overflow-hidden pb-10">
-        <img className="absolute inset-0 h-full w-full object-cover" src={testimonial} alt="testimonialbackground" />
+        <img className="absolute inset-0 h-full w-full scale-105 object-cover blur-sm" src={testimonial} alt="testimonialbackground" />
         <div className="absolute inset-0 bg-black/60" />
         <h1 className="relative z-10 text-white text-center font-bold text-2xl md:text-4xl px-4 py-12 md:py-20">What our customers say about us</h1>
         
