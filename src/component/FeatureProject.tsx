@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Zap, PanelTop, PiggyBank } from 'lucide-react';
+import { MapPin, Zap, PanelTop } from 'lucide-react';
 import karl from '../assets/image1.jpg';
 import delrayph2 from '../assets/delrayph2.jpg';
 import ianshot from '../assets/2.jpg';
@@ -8,13 +8,12 @@ import bulacan from '../assets/bulacan.jpg';
 const projects = [
     {
         client: "Caloocan City",
-        system: "6kWp Hybrid System",
+        system: "12kWp Hybrid System",
         image: karl,
         overview: "Optimizing Energy Generation and Savings",
         details: [
             { icon: MapPin, label: "Location", value: "Caloocan City" },
-            { icon: PanelTop, label: "Panels Installed", value: "12 x 715W Solar Panels" },
-            { icon: PiggyBank, label: "Potential Monthly Savings", value: "₱8,700 – ₱10,200" },
+            { icon: PanelTop, label: "Panels Installed", value: "12 x 725W Solar Panels" },
         ],
     },
         {
@@ -24,8 +23,7 @@ const projects = [
         overview: "Optimizing Energy Generation and Savings",
         details: [
             { icon: MapPin, label: "Location", value: "Caloocan City" },
-            { icon: PanelTop, label: "Panels Installed", value: "12 x 715W Solar Panels" },
-            { icon: PiggyBank, label: "Potential Monthly Savings", value: "₱8,700 – ₱10,200" },
+            { icon: PanelTop, label: "Panels Installed", value: "5 x 720W Solar Panels" },
         ],
     },
         {
@@ -35,19 +33,17 @@ const projects = [
         overview: "Optimizing Energy Generation and Savings",
         details: [
             { icon: MapPin, label: "Location", value: "Caloocan City" },
-            { icon: PanelTop, label: "Panels Installed", value: "12 x 715W Solar Panels" },
-            { icon: PiggyBank, label: "Potential Monthly Savings", value: "₱8,700 – ₱10,200" },
+            { icon: PanelTop, label: "Panels Installed", value: "11 x 720W Solar Panels" },
         ],
     },
         {
         client: "Bulacan",
-        system: "8kWp Hybrid System",
+        system: "6kWp Hybrid System",
         image: bulacan,
         overview: "Optimizing Energy Generation and Savings",
         details: [
             { icon: MapPin, label: "Location", value: "Bulacan" },
-            { icon: PanelTop, label: "Panels Installed", value: "12 x 715W Solar Panels" },
-            { icon: PiggyBank, label: "Potential Monthly Savings", value: "₱8,700 – ₱10,200" },
+            { icon: PanelTop, label: "Panels Installed", value: "10 x 600W Solar Panels" },
         ],
     },
 ];
