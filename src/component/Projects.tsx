@@ -5,6 +5,14 @@ import logo from "../assets/facebook-bg-png.png";
 import residential from "../assets/residential.jpg";
 import image3 from "../assets/image3.jpg";
 import ian from "../assets/ian.jpg";
+import ianiarshot from "../assets/ianarshot.jpg";
+import bulacan from "../assets/bulacan.jpg";
+import bulacan2 from "../assets/bulacan2.jpg";
+import delrayph2 from "../assets/delrayph2.jpg";
+import delray2ph22 from "../assets/delray2ph22.jpg";
+import ianshot from "../assets/2.jpg";
+import atevi from "../assets/ate-vi1.jpg";
+import atevi2 from "../assets/atevi2.jpg";
 
 type Project = {
     id: number;
@@ -40,7 +48,7 @@ const projects: Project[] = [
         category: "Residential",
         location: "Caloocan city",
         capacity: "6 kW",
-        images: [promoImage],
+        images: [delrayph2, delray2ph22],
     },
     {
         id: 4,
@@ -48,7 +56,23 @@ const projects: Project[] = [
         category: "Residential",
         location: "Caloocan city",
         capacity: "8 kW",
-        images: [ian],
+        images: [ian, ianiarshot, ianshot],
+    },
+    {
+        id: 5,
+        title: "bulacan",
+        category: "Residential",
+        location: "Caloocan city",
+        capacity: "6 kW",
+        images: [bulacan, bulacan2],
+    },
+    {
+        id: 6,
+        title: "ate vi private pool",
+        category: "Commercial",
+        location: "Caloocan city",
+        capacity: "16 kW",
+        images: [atevi, atevi2],
     },
 ];
 
