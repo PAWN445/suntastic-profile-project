@@ -14,40 +14,52 @@ import { Link } from 'react-router-dom'
 
 const services = [
     {
-        title: "Engineering and Design",
+        title: "Residential Solar",
         image: image4,
         description:
-            "We design custom solar power systems and help clients visualize layout and performance before installation with plans, diagrams and simulations.",
+            "Rooftop solar for homes, reducing electricity bills and carbon footprint while increasing energy independence.",
     },
     {
-        title: "Procurement, Installation, and Commissioning",
+        title: "Commercial Solar",
         image: image5,
         description:
-            "We handle all aspects of solar power system installation, including purchasing, logistics, construction, testing, commissioning and energization, for a seamless experience.",
+            "Solar systems for offices, malls and businesses.",
     },
     {
-        title: "Operations & Maintenance",
+        title: "Industrial Solar",
         image: image6,
         description:
-            "We train clients and provide handover so they can operate their own system, and offer management services for peak performance throughout the system's lifetime.",
+            "Large-scale installations for factories and plants.",
     },
     {
-        title: "Solar Panel Cleaning",
+        title: "Hybrid Systems",
         image: image1,
         description:
-            "We remove dust, dirt and bird droppings from your panels to help keep them performing well.",
+            "Solar + battery for continuous, reliable power supply.",
     },
     {
-        title: "Net Metering Service",
+        title: "Off Grid",
         image: image2,
         description:
-            "We assist with the requirements and application process so you can earn credits for the excess power your system exports to the grid.",
+            "Standalone solar for remote areas without grid access.",
     },
     {
-        title: "Electrical Works",
+        title: "Grid Tie",
         image: image3,
         description:
-            "We provide electrical installation, wiring and repair work for your home or business.",
+            "Connect to the utility grid and sell surplus energy back.",
+    },
+    {
+        title: "Maintenance",
+            image: image3,
+            description:
+                "Regular upkeep and repair for peak system efficiency.",
+    },
+    {
+        title: "Energy Audit",
+            image: image3,
+            description:
+                "Assess your energy usage and recommend the right solar solution.",
     },
 ];
 
