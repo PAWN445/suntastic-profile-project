@@ -247,7 +247,7 @@ function Projects() {
                     <div className="flex flex-col gap-4">
                         <h6>CONTACT INFORMATION</h6>
                         <address className="text-balance not-italic">
-                            1053 Zabarte Rd,<br />
+                            1053 Zapote Rd,<br />
                             Caloocan City, Philippines<br />
                             near Wadfow Ammena Construction Supplies Trading
                         </address>

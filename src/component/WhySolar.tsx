@@ -164,7 +164,7 @@ function WhySolar(){
             <div className="flex flex-col gap-4">
                 <h6>CONTACT INFORMATION</h6>
                 <h6 className="text-balance">
-                    1053 Zabarte rd,<br/>
+                    1053 Zapote rd,<br/>
                     Caloocan City, Philippines <br/>
                     near at wadfow ammena construction supplies trading
                 </h6>

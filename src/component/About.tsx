@@ -23,7 +23,7 @@ function About(){
             <div className='flex flex-col m-4 gap-2 justify-center'>
                 <h3 className='font-bold'>YOUR MOST RELIABLE SOLAR PARTNER</h3>
                 <h6 className='font-extrabold text-3xl'>SUNTASTIC SOLAR CORP</h6>
-                <p className='text-balance'>Established in April 2026, Suntastic Solar Corporation is a solar energy solutions provider committed<br/> 
+                <p className='text-balance'>is Trusted Renewable Energy Company dedicated to Delivering High-Quality Solar Energy Solutions to residentials, commercial, and industrial clients across the Philippines. Established in April 2026, Suntastic Solar Corporation is a solar energy solutions provider committed<br/> 
                 to making clean, reliable, and sustainable energy accessible to Filipino homes and businesses.</p>
                 <p className='text-balance'>We specialize in providing comprehensive solar energy solutions for residential, commercial, and <br/>
                 industrial applications. Through quality solar products, professional installation, and carefully designed systems, <br/>
@@ -169,7 +169,7 @@ function About(){
             <div className="flex flex-col gap-4">
                 <h6>CONTACT INFORMATION</h6>
                 <h6 className="text-balance">
-                    1053 Zabarte rd,<br/>
+                    1053 Zapote rd,<br/>
                     Caloocan City, Philippines <br/>
                     near at wadfow ammena construction supplies trading <br/>
                 </h6>

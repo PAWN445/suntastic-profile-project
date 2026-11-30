@@ -120,7 +120,7 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
 
             <div className='rounded-xl mx-auto my-auto p-6'>
                 <img className='rounded-2xl h-100 w-full shadow-2xl' src={customerservice} alt="contact bg" />
-                <p className='m-4 text-balance'>1053 Zabarte rd,<br/>
+                <p className='m-4 text-balance'>1053 Zapote rd,<br/>
                     Caloocan City, Philippines</p>
                 <div className='flex flex-col gap-2 p-2 m-2'>
                     <div className='flex flex-row gap-2'>
@@ -170,7 +170,7 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
             <div className="flex flex-col gap-4">
                 <h6>CONTACT INFORMATION</h6>
                 <h6 className="text-balance">
-                    1053 Zabarte rd,<br/>
+                    1053 Zapote rd,<br/>
                     Caloocan City, Philippines <br/>
                     near at wadfow ammena construction supplies trading <br/>
                 </h6>
