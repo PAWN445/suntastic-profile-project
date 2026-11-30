@@ -1,15 +1,51 @@
 import { Link } from 'react-router-dom';
 import { MapPin, Zap, PanelTop, PiggyBank } from 'lucide-react';
 import karl from '../assets/image1.jpg';
+import delrayph2 from '../assets/delrayph2.jpg';
+import ianshot from '../assets/2.jpg';
+import bulacan from '../assets/bulacan.jpg';
 
 const projects = [
     {
-        client: "Sir Karl",
+        client: "Caloocan City",
         system: "6kWp Hybrid System",
         image: karl,
         overview: "Optimizing Energy Generation and Savings",
         details: [
             { icon: MapPin, label: "Location", value: "Caloocan City" },
+            { icon: PanelTop, label: "Panels Installed", value: "12 x 715W Solar Panels" },
+            { icon: PiggyBank, label: "Potential Monthly Savings", value: "₱8,700 – ₱10,200" },
+        ],
+    },
+        {
+        client: "Caloocan City",
+        system: "6kWp Hybrid System",
+        image: delrayph2,
+        overview: "Optimizing Energy Generation and Savings",
+        details: [
+            { icon: MapPin, label: "Location", value: "Caloocan City" },
+            { icon: PanelTop, label: "Panels Installed", value: "12 x 715W Solar Panels" },
+            { icon: PiggyBank, label: "Potential Monthly Savings", value: "₱8,700 – ₱10,200" },
+        ],
+    },
+        {
+        client: "Caloocan City",
+        system: "8kWp Hybrid System",
+        image: ianshot,
+        overview: "Optimizing Energy Generation and Savings",
+        details: [
+            { icon: MapPin, label: "Location", value: "Caloocan City" },
+            { icon: PanelTop, label: "Panels Installed", value: "12 x 715W Solar Panels" },
+            { icon: PiggyBank, label: "Potential Monthly Savings", value: "₱8,700 – ₱10,200" },
+        ],
+    },
+        {
+        client: "Bulacan",
+        system: "8kWp Hybrid System",
+        image: bulacan,
+        overview: "Optimizing Energy Generation and Savings",
+        details: [
+            { icon: MapPin, label: "Location", value: "Bulacan" },
             { icon: PanelTop, label: "Panels Installed", value: "12 x 715W Solar Panels" },
             { icon: PiggyBank, label: "Potential Monthly Savings", value: "₱8,700 – ₱10,200" },
         ],
@@ -22,7 +58,7 @@ function FeaturedProjects(){
             <div className="text-center">
                 <p className="text-sm font-bold tracking-widest text-green-700">SUNTASTIC SOLAR CORP</p>
                 <h2 className="mt-2 text-4xl font-black">Featured Projects</h2>
-                <div className="mx-auto mt-3 h-1 w-16 bg-amber-500" />
+                <div className="mx-auto mt-3 h-1 w-16 bg-green-700" />
             </div>
 
             <div className="mx-auto mt-12 flex max-w-6xl flex-col gap-10">
@@ -30,7 +66,7 @@ function FeaturedProjects(){
                     <article key={project.client} className="group grid overflow-hidden rounded-2xl bg-white shadow-xl md:grid-cols-2">
                         <div className="relative h-72 overflow-hidden md:h-auto md:min-h-112">
                             <img className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" src={project.image} alt={`${project.system} sa project ni ${project.client}`} loading="lazy" />
-                            <span className="absolute top-4 left-4 flex items-center gap-1 rounded-full bg-amber-500 px-4 py-1 text-sm font-bold text-white">
+                            <span className="absolute top-4 left-4 flex items-center gap-1 rounded-full bg-green-700 px-4 py-1 text-sm font-bold text-white">
                                 <Zap className="h-4 w-4" /> {project.system}
                             </span>
                         </div>
