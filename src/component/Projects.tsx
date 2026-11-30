@@ -2,6 +2,9 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import promoImage from "../assets/nopromo.png";
 import logo from "../assets/facebook-bg-png.png";
+import residential from "../assets/residential.jpg";
+import image3 from "../assets/image3.jpg";
+import ian from "../assets/ian.jpg";
 
 type Project = {
     id: number;
@@ -21,7 +24,7 @@ const projects: Project[] = [
         category: "Residential",
         location: "Caloocan city",
         capacity: "12 kW",
-        images: [promoImage, logo],
+        images: [residential, image3],
     },
     {
         id: 2,
@@ -38,6 +41,14 @@ const projects: Project[] = [
         location: "Caloocan city",
         capacity: "6 kW",
         images: [promoImage],
+    },
+    {
+        id: 4,
+        title: "kingstown 2",
+        category: "Residential",
+        location: "Caloocan city",
+        capacity: "8 kW",
+        images: [ian],
     },
 ];
 
