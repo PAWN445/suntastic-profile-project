@@ -13,6 +13,7 @@ import { Star } from 'lucide-react';
 import {useState } from 'react';
 import { Link } from 'react-router-dom'
 import OurProducts from './OurProducts';
+import InstallationProcess from './InstallationProcess';
 
 
 const services = [
@@ -173,6 +174,7 @@ function calculate(){
         </div>
     </section>
     <OurProducts />
+    <InstallationProcess />
 
 <br/>
 
