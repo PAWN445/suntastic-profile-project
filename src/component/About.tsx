@@ -1,4 +1,4 @@
-import bgcal from '../assets/bg-cal.jpg'
+import aboutbg from '../assets/aboutbg.jpg'
 import image4 from '../assets/ianairshot.jpg'
 import { Link } from 'react-router-dom'
 import Footer from './Footer';
@@ -9,7 +9,7 @@ function About(){
     return(
         <>
         <div className="relative bg-black w-full min-h-100 overflow-hidden text-white">
-            <img className='absolute h-full w-full object-cover' src={bgcal} alt="bgcal" />
+            <img className='absolute h-full w-full object-cover' src={aboutbg} alt="aboutbg" />
             <div className="absolute inset-0 bg-black/60"/>
             <div className='relative z-10 flex min-h-100 flex-col items-center justify-center gap-2 px-4 pt-24 pb-8 text-center text-white'>
                 <h1 className=' font-bold text-2xl'>ABOUT SUNTASTIC SOLAR CORP</h1>
