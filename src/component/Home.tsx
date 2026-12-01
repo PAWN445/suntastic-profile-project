@@ -67,6 +67,8 @@ const services = [
     },
 ];
 
+const MESSENGER_URL = "https://m.me/SuntasticsolarCo/";
+
 function Home(){
         const [bill, setBill] = useState("");
    const [cal, setCal] = useState<number>(0);
@@ -209,7 +211,7 @@ function calculate(){
           <div className="flex w-full max-w-200 flex-col rounded-2xl sm:p-6 text-white justify-center gap-6">
             <h1 className="font-bold text-3xl md:text-5xl"><span className="text-green-700">Install</span> <span className="text-yellow-500">Now!!</span><br/><span> Pay Later Soon</span></h1>
             <p>We’ve partnered with the top banks and trusted financing institutions in the Philippines. We want to make solar energy be more accessible to every Filipino by offering various payment schemes and financing options.</p>
-                  <button className="bg-green-800 rounded-xl p-2 text-white mt-2 w-full max-w-80">Message Us Now</button>
+                  <a href={MESSENGER_URL} target="_blank" rel="noopener noreferrer" className="block text-center bg-green-800 rounded-xl p-2 text-white mt-2 w-full max-w-80">Message Us Now</a>
           </div>
 
         </div>
@@ -261,7 +263,7 @@ function calculate(){
           </div>
           */}
         </div>
-          <button className="relative z-10 w-50 mx-auto bg-green-700 text-white p-4 rounded-xl">Message us now</button>
+          <a href={MESSENGER_URL} target="_blank" rel="noopener noreferrer" className="relative z-10 w-50 mx-auto bg-green-700 text-white p-4 rounded-xl">Message us now</a>
       </div>
 
       <Footer />
