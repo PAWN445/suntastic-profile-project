@@ -3,6 +3,7 @@ import image1 from "../assets/image1.jpg";
 import image2 from "../assets/ate-vi1.jpg";
 import image3 from "../assets/ian.jpg";
 import ian from "../assets/ian.jpg";
+import ianairshot from "../assets/ianairshot.jpg";
 import residential from "../assets/residential.jpg";
 import commercial from "../assets/commercial.jpg";
 import industrial from "../assets/industrial.jpg";
@@ -37,7 +38,7 @@ const services = [
     },
     {
         title: "Hybrid Systems",
-        image: ian,
+        image: ianairshot,
         description:
             "Solar + battery for continuous, reliable power supply.",
     },
@@ -49,7 +50,7 @@ const services = [
     },
     {
         title: "Grid Tie",
-        image: image3,
+        image: ian,
         description:
             "Connect to the utility grid and sell surplus energy back.",
     },
