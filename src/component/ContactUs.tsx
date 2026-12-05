@@ -18,10 +18,10 @@ const emptyForm = {
 };
 
 const contacts = [
-    { icon: Phone, label: "Tawagan kami", value: "0969 018 6025", href: "tel:+639690186025" },
+    { icon: Phone, label: "Phone", value: "0969 018 6025", href: "tel:+639690186025" },
     { icon: Phone, label: "Landline", value: "(02) 8641 6976", href: "tel:+63286416976" },
     { icon: Mail, label: "Email", value: "suntasticsolarcorporation@gmail.com", href: "mailto:suntasticsolarcorporation@gmail.com" },
-    { icon: MessageCircle, label: "Messenger", value: "I-chat kami", href: MESSENGER_URL },
+    { icon: MessageCircle, label: "Messenger", value: "Chat with us", href: MESSENGER_URL },
 ];
 
 const fields = [
