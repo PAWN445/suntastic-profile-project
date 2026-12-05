@@ -13,6 +13,8 @@ import delrayph2 from "../assets/delrayph2.jpg";
 import delray2ph22 from "../assets/delray2ph22.jpg";
 import atevi from "../assets/ate-vi1.jpg";
 import atevi2 from "../assets/atevi2.jpg";
+import image4 from "../assets/4.jpeg";
+import boysimage from "../assets/boys.png";
 
 type Project = {
     id: number;
@@ -40,7 +42,7 @@ const projects: Project[] = [
         category: "Residential",
         location: "Caloocan City",
         capacity: "8 kW",
-        images: [promoImage, logo],
+        images: [image4, boysimage],
     },
     {
         id: 3,
