@@ -16,6 +16,7 @@ import { Link } from 'react-router-dom'
 import OurProducts from './OurProducts';
 import InstallationProcess from './InstallationProcess';
 import FeaturedProjects from "./FeatureProject";
+import boysimage from "../assets/boys.png";
 
 
 const services = [
@@ -63,7 +64,7 @@ const services = [
     },
     {
         title: "Energy Audit",
-            image: image3,
+            image: boysimage,
             description:
                 "Assess your energy usage and recommend the right solar solution.",
     },
