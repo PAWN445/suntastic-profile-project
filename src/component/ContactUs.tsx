@@ -92,7 +92,8 @@ function ContactUs() {
                 <div className="relative z-10 flex min-h-120 flex-col items-center justify-center px-4 pt-20 pb-28 text-center">
                     <span className="mb-4 rounded-full bg-white px-4 py-1 text-sm font-bold text-green-800">FREE Ocular Site Visit</span>
                     <h1 className="mb-4 text-4xl font-black text-white md:text-6xl">Let's Talk <span className="text-green-400">Solar</span></h1>
-                    <p className="max-w-xl text-base text-white/90 md:text-xl">May tanong ba kayo o gusto nang magpa-assess? Mag-message lang, nandito kami para tumulong.</p>
+                    <p className="max-w-xl text-base text-white/90 md:text-xl">Have questions or planning to switch to solar energy? Get in touch with us for a professional assessment. Our team is ready to assist you every step of the way.
+                    </p>
                 </div>
             </div>
 
@@ -122,7 +123,14 @@ function ContactUs() {
                         <img className="absolute inset-0 h-full w-full object-cover" src={customerservice} alt="Customer service ng Suntastic" />
                         <div className="absolute inset-0 bg-linear-to-t from-green-950/95 via-green-950/30 to-transparent" />
                         <div className="absolute bottom-0 p-8 text-white">
-                            <h2 className="mb-3 text-3xl font-black">Bisitahin kami</h2>
+                            <h2 className="mb-3 text-3xl font-black">Visit Us</h2>
+                            <h3 className="mb-1 text-lg font-semibold">Suntastic Solar Corporation</h3>
+                            <h4 className="mb-6 text-sm text-white/90">We'd love to hear from you! Visit our office and let our team help you find the right solar energy solution for your needs.</h4>
+                            <p className="mb-1 text-sm text-white/90">Mon - Sat: 8:00 AM - 5:00 PM</p>
+                            <p className="mb-1 text-sm text-white/90">Sun: Closed</p>
+                            <p className="mb-1 text-sm text-white/90">Phone: (02) 8641 6976</p>
+                            <p className="mb-1 text-sm text-white/90">Mobile: 0969 018 6025</p>
+                            <p className="mb-1 text-sm text-white/90">Email: suntasticsolarcorporation@gmail.com</p>
                             <p className="flex gap-2">
                                 <MapPin className="shrink-0 text-green-400" />
                                 <span>1053 Zapote Rd, Caloocan City, Philippines</span>
@@ -133,8 +141,8 @@ function ContactUs() {
                     {/* Form */}
                     <form onSubmit={handleSubmit} className="grid gap-4 p-6 sm:grid-cols-2 md:p-10 lg:col-span-3">
                         <div className="sm:col-span-2">
-                            <h2 className="text-3xl font-black text-gray-900">Magpadala ng <span className="text-green-700">mensahe</span></h2>
-                            <p className="text-gray-500">Punan ang form at kokontakin namin kayo.</p>
+                            <h2 className="text-3xl font-black text-gray-900">Send us a <span className="text-green-700">Message</span></h2>
+                            <p className="text-gray-500">Fill out the form below, and our team will get in touch with you as soon as possible. We're here to assist you with your solar energy needs.</p>
                         </div>
 
                         {fields.map((field) => (
@@ -174,10 +182,10 @@ function ContactUs() {
                         </button>
 
                         {status === 'success' && (
-                            <p role="status" className="rounded-xl bg-green-50 p-3 text-green-700 sm:col-span-2">Salamat! Natanggap na namin ang inyong mensahe at kokontakin namin kayo sa lalong madaling panahon.</p>
+                            <p role="status" className="rounded-xl bg-green-50 p-3 text-green-700 sm:col-span-2">Thank you! We have received your message and will contact you as soon as possible.</p>
                         )}
                         {status === 'error' && (
-                            <p role="alert" className="rounded-xl bg-red-50 p-3 text-red-600 sm:col-span-2">May nangyaring error. Pakisubukan ulit o tawagan kami sa (02) 8641 6976.</p>
+                            <p role="alert" className="rounded-xl bg-red-50 p-3 text-red-600 sm:col-span-2">An error occurred. Please try again or call us at (02) 8641 6976.</p>
                         )}
                     </form>
                 </div>

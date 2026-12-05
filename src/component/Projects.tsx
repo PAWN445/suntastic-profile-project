@@ -188,7 +188,7 @@ function Projects() {
                         Our <span className="text-green-400">Projects</span>
                     </h1>
                     <p className="mt-4 max-w-xl text-base text-white/90 md:text-xl">
-                        Tingnan ang mga solar installation ng Suntastic team.
+                        Take a closer look at our solar installations, showcasing our commitment to quality, reliability, and clean energy solutions.
                     </p>
                 </div>
             </div>
