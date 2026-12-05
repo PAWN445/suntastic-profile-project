@@ -90,8 +90,8 @@ function ContactUs() {
                 <img className="absolute inset-0 h-full w-full object-cover" src={contactbg} alt="" />
                 <div className="absolute inset-0 bg-linear-to-br from-green-950/90 via-green-900/70 to-black/40" />
                 <div className="relative z-10 flex min-h-120 flex-col items-center justify-center px-4 pt-20 pb-28 text-center">
-                    <span className="mb-4 rounded-full bg-yellow-400 px-4 py-1 text-sm font-bold text-green-950">FREE Ocular Site Visit</span>
-                    <h1 className="mb-4 text-4xl font-black text-white md:text-6xl">Let's Talk <span className="text-yellow-400">Solar</span></h1>
+                    <span className="mb-4 rounded-full bg-green-700 px-4 py-1 text-sm font-bold text-green-950">FREE Ocular Site Visit</span>
+                    <h1 className="mb-4 text-4xl font-black text-white md:text-6xl">Let's Talk <span className="text-green-700">Solar</span></h1>
                     <p className="max-w-xl text-base text-white/90 md:text-xl">May tanong ba kayo o gusto nang magpa-assess? Mag-message lang, nandito kami para tumulong.</p>
                 </div>
             </div>
@@ -124,7 +124,7 @@ function ContactUs() {
                         <div className="absolute bottom-0 p-8 text-white">
                             <h2 className="mb-3 text-3xl font-black">Bisitahin kami</h2>
                             <p className="flex gap-2">
-                                <MapPin className="shrink-0 text-yellow-400" />
+                                <MapPin className="shrink-0 text-green-700" />
                                 <span>1053 Zapote Rd, Caloocan City, Philippines</span>
                             </p>
                         </div>
