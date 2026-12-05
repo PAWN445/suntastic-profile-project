@@ -274,15 +274,15 @@ function Projects() {
 
                         {/* Call to action */}
                         <div className="mt-16 rounded-3xl bg-linear-to-r from-green-800 to-green-600 px-6 py-10 text-center text-white shadow-xl">
-                            <h2 className="text-2xl font-black md:text-4xl">Ikaw na ang susunod!</h2>
-                            <p className="mt-2 text-white/90">Magpa-schedule ng libreng ocular site visit.</p>
+                            <h2 className="text-2xl font-black md:text-4xl">Ready to Switch to Solar?</h2>
+                            <p className="mt-2 text-white/90">Schedule a free ocular site visit and get a solar solution designed for your home or business.</p>
                             <a
                                 href={MESSENGER_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="mt-6 inline-block rounded-full bg-white px-10 py-3 font-bold text-green-800 transition hover:bg-green-100"
                             >
-                                Message Us Now
+                                Schedule a Visit
                             </a>
                         </div>
                     </div>
