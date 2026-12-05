@@ -126,8 +126,7 @@ function ContactUs() {
                             <h2 className="mb-3 text-3xl font-black">Visit Us</h2>
                             <h3 className="mb-1 text-lg font-semibold">Suntastic Solar Corporation</h3>
                             <h4 className="mb-6 text-sm text-white/90">We'd love to hear from you! Visit our office and let our team help you find the right solar energy solution for your needs.</h4>
-                            <p className="mb-1 text-sm text-white/90">Mon - Sat: 8:00 AM - 5:00 PM</p>
-                            <p className="mb-1 text-sm text-white/90">Sun: Closed</p>
+                            <p className="mb-1 text-sm text-white/90">Mon - Sun: 8:00 AM - 5:00 PM</p>
                             <p className="mb-1 text-sm text-white/90">Phone: (02) 8641 6976</p>
                             <p className="mb-1 text-sm text-white/90">Mobile: 0969 018 6025</p>
                             <p className="mb-1 text-sm text-white/90">Email: suntasticsolarcorporation@gmail.com</p>
