@@ -22,7 +22,7 @@ const products: Product[] = [
         title: "Solar Panels",
         headline: ["SOLAR", "PANELS"],
         image: panel,
-        size: "scale-150",
+        size: "scale-200",
         highlight: "Up to 720W",
         description:
             "High-efficiency monocrystalline and polycrystalline panels with 25-year performance warranty.",
@@ -31,7 +31,7 @@ const products: Product[] = [
         title: "Inverters",
         headline: ["SMART", "INVERTER"],
         image: inverter,
-        size: "scale-150",
+        size: "scale-200",
         highlight: "Up to 98%",
         description:
             "String and hybrid inverters from trusted brands, with built-in monitoring.",
@@ -40,7 +40,7 @@ const products: Product[] = [
         title: "Lithium Batteries",
         headline: ["POWER", "BATTERY"],
         image: battery,
-        size: "scale-150",
+        size: "scale-200",
         highlight: "LiFePO4",
         description:
             "Safe, long-lasting energy storage for day and night power independence.",
