@@ -8,6 +8,7 @@ import residential from "../assets/residential.jpg";
 import commercial from "../assets/commercial.jpg";
 import industrial from "../assets/industrial.jpg";
 import testimonial from "../assets/forbg.jpeg";
+import image4 from "../assets/4.jpeg";
 import Footer from "./Footer";
 import { Star } from 'lucide-react';
 import {useState } from 'react';
@@ -56,7 +57,7 @@ const services = [
     },
     {
         title: "Maintenance",
-            image: image3,
+            image: image4,
             description:
                 "Regular upkeep and repair for peak system efficiency.",
     },
