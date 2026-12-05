@@ -179,7 +179,7 @@ function Projects() {
             {/* Hero */}
             <div className="relative w-full overflow-hidden">
                 <img className="absolute inset-0 h-full w-full object-cover" src={ianiarshot} alt="" />
-                <div className="absolute inset-0 bg-linear-to-br from-green-950/90 via-green-900/70 to-black/30" />
+                <div className="absolute inset-0 bg-black/40" />
                 <div className="relative z-10 flex min-h-120 flex-col items-center justify-center px-4 pt-24 pb-28 text-center text-white">
                     <span className="mb-4 rounded-full bg-white px-4 py-1 text-sm font-bold text-green-800">
                         #BawasBill

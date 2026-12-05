@@ -88,7 +88,7 @@ function ContactUs() {
             {/* Hero */}
             <div className="relative w-full overflow-hidden">
                 <img className="absolute inset-0 h-full w-full object-cover" src={contactbg} alt="" />
-                <div className="absolute inset-0 bg-linear-to-br from-green-950/90 via-green-900/70 to-black/40" />
+                <div className="absolute inset-0 bg-black/40" />
                 <div className="relative z-10 flex min-h-120 flex-col items-center justify-center px-4 pt-20 pb-28 text-center">
                     <span className="mb-4 rounded-full bg-white px-4 py-1 text-sm font-bold text-green-800">FREE Ocular Site Visit</span>
                     <h1 className="mb-4 text-4xl font-black text-white md:text-6xl">Let's Talk <span className="text-green-400">Solar</span></h1>
