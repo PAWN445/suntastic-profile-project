@@ -1,4 +1,6 @@
-import { Sun, Zap, BatteryCharging, type LucideIcon } from 'lucide-react';
+import battery from "../assets/suness-battery.png";
+import inverter from "../assets/deye-inverter.png";
+import panel from "../assets/canadian-panel.png";
 import { Link } from 'react-router-dom';
 
 // Kapag may transparent PNG ka na, i-uncomment ito at ilagay sa "image" ng product
@@ -9,7 +11,6 @@ import { Link } from 'react-router-dom';
 type Product = {
     title: string;
     headline: [string, string];
-    icon: LucideIcon;
     image?: string;
     highlight: string;
     description: string;
@@ -19,8 +20,7 @@ const products: Product[] = [
     {
         title: "Solar Panels",
         headline: ["SOLAR", "PANELS"],
-        icon: Sun,
-        // image: panelImg,
+        image: panel,
         highlight: "Up to 720W",
         description:
             "High-efficiency monocrystalline and polycrystalline panels with 25-year performance warranty.",
@@ -28,8 +28,7 @@ const products: Product[] = [
     {
         title: "Inverters",
         headline: ["SMART", "INVERTER"],
-        icon: Zap,
-        // image: inverterImg,
+        image: inverter,
         highlight: "Up to 98%",
         description:
             "String and hybrid inverters from trusted brands, with built-in monitoring.",
@@ -37,8 +36,7 @@ const products: Product[] = [
     {
         title: "Lithium Batteries",
         headline: ["POWER", "BATTERY"],
-        icon: BatteryCharging,
-        // image: batteryImg,
+        image: battery,
         highlight: "LiFePO4",
         description:
             "Safe, long-lasting energy storage for day and night power independence.",
@@ -77,10 +75,9 @@ function OurProducts() {
                                         className="h-full w-full -rotate-12 object-contain drop-shadow-2xl transition duration-500 group-hover:-rotate-6 group-hover:scale-105"
                                     />
                                 ) : (
-                                    <product.icon
-                                        aria-hidden="true"
-                                        className="h-44 w-44 -rotate-12 text-lime-500 drop-shadow-2xl transition duration-500 group-hover:-rotate-6 group-hover:scale-105"
-                                    />
+                                    <div className="flex h-full w-full items-center justify-center rounded-2xl bg-gray-200 text-gray-400">
+                                        No Image
+                                    </div>
                                 )}
                             </div>
 
