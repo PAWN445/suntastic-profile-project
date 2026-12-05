@@ -34,7 +34,7 @@ const fields = [
 ] as const;
 
 const inputStyle =
-    "w-full rounded-xl border border-gray-200 bg-stone-50 px-4 py-3 outline-none transition focus:border-green-600 focus:bg-white focus:ring-4 focus:ring-green-100";
+    "w-full rounded-xl border border-gray-200 bg-green-50 px-4 py-3 outline-none transition focus:border-green-600 focus:bg-white focus:ring-4 focus:ring-green-100";
 
 function ContactUs() {
     const [formData, setFormData] = useState(emptyForm);
@@ -90,13 +90,13 @@ function ContactUs() {
                 <img className="absolute inset-0 h-full w-full object-cover" src={contactbg} alt="" />
                 <div className="absolute inset-0 bg-linear-to-br from-green-950/90 via-green-900/70 to-black/40" />
                 <div className="relative z-10 flex min-h-120 flex-col items-center justify-center px-4 pt-20 pb-28 text-center">
-                    <span className="mb-4 rounded-full bg-green-700 px-4 py-1 text-sm font-bold text-white">FREE Ocular Site Visit</span>
-                    <h1 className="mb-4 text-4xl font-black text-white md:text-6xl">Let's Talk <span className="text-white">Solar</span></h1>
+                    <span className="mb-4 rounded-full bg-white px-4 py-1 text-sm font-bold text-green-800">FREE Ocular Site Visit</span>
+                    <h1 className="mb-4 text-4xl font-black text-white md:text-6xl">Let's Talk <span className="text-green-400">Solar</span></h1>
                     <p className="max-w-xl text-base text-white/90 md:text-xl">May tanong ba kayo o gusto nang magpa-assess? Mag-message lang, nandito kami para tumulong.</p>
                 </div>
             </div>
 
-            <div className="bg-stone-50 px-4 pb-12">
+            <div className="bg-green-50 px-4 pb-12">
                 {/* Contact cards na nakapatong sa hero */}
                 <div className="relative z-10 mx-auto -mt-16 grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
                     {contacts.map(({ icon: Icon, label, value, href }) => (
@@ -124,7 +124,7 @@ function ContactUs() {
                         <div className="absolute bottom-0 p-8 text-white">
                             <h2 className="mb-3 text-3xl font-black">Bisitahin kami</h2>
                             <p className="flex gap-2">
-                                <MapPin className="shrink-0 text-green-700" />
+                                <MapPin className="shrink-0 text-green-400" />
                                 <span>1053 Zapote Rd, Caloocan City, Philippines</span>
                             </p>
                         </div>
@@ -160,7 +160,7 @@ function ContactUs() {
 
                         <label className="flex items-start gap-2 text-sm text-gray-600 sm:col-span-2">
                             <input type="checkbox" name="agreeToTerm" checked={formData.agreeToTerm}
-                                onChange={handleChange} className="mt-1 accent-green-400" />
+                                onChange={handleChange} className="mt-1 accent-green-700" />
                             <span>
                                 By clicking 'Submit' below, you confirm that you have read and understand
                                 this form and agree to the collection, use, and storage of your personal information.

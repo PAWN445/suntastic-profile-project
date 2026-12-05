@@ -117,7 +117,7 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
                 className="w-full max-w-3xl overflow-hidden rounded-3xl bg-white shadow-2xl"
                 onClick={(e) => e.stopPropagation()}
             >
-                <div className="relative bg-stone-900">
+                <div className="relative bg-green-950">
                     <img
                         className="h-[50vh] w-full object-contain md:h-[60vh]"
                         src={project.images[index]}
@@ -181,11 +181,11 @@ function Projects() {
                 <img className="absolute inset-0 h-full w-full object-cover" src={ianiarshot} alt="" />
                 <div className="absolute inset-0 bg-linear-to-br from-green-950/90 via-green-900/70 to-black/30" />
                 <div className="relative z-10 flex min-h-120 flex-col items-center justify-center px-4 pt-24 pb-28 text-center text-white">
-                    <span className="mb-4 rounded-full bg-yellow-400 px-4 py-1 text-sm font-bold text-green-950">
+                    <span className="mb-4 rounded-full bg-white px-4 py-1 text-sm font-bold text-green-800">
                         #BawasBill
                     </span>
                     <h1 className="text-4xl font-black md:text-6xl">
-                        Our <span className="text-yellow-400">Projects</span>
+                        Our <span className="text-green-400">Projects</span>
                     </h1>
                     <p className="mt-4 max-w-xl text-base text-white/90 md:text-xl">
                         Tingnan ang mga solar installation ng Suntastic team.
@@ -193,7 +193,7 @@ function Projects() {
                 </div>
             </div>
 
-            <section className="w-full bg-linear-to-b from-green-50 via-stone-50 to-yellow-50 px-6 pb-16">
+            <section className="w-full bg-linear-to-b from-green-50 via-white to-green-50 px-6 pb-16">
                 {projects.length === 0 ? (
                     <div className="flex flex-col items-center justify-center py-16 text-center">
                         <img className="h-64 object-contain" src={promoImage} alt="" />
@@ -249,7 +249,7 @@ function Projects() {
                                             <Images size={14} /> {p.images.length}
                                         </span>
                                     </div>
-                                    <div className="w-full border-t-4 border-yellow-400 p-5">
+                                    <div className="w-full border-t-4 border-green-600 p-5">
                                         <h2 className="text-lg font-black text-gray-900 group-hover:text-green-700">
                                             {p.title}
                                         </h2>
@@ -257,7 +257,7 @@ function Projects() {
                                             <span className="flex items-center gap-1 text-gray-500">
                                                 <MapPin size={16} /> {p.location}
                                             </span>
-                                            <span className="flex items-center gap-1 rounded-full bg-yellow-100 px-3 py-1 font-bold text-yellow-800">
+                                            <span className="flex items-center gap-1 rounded-full bg-green-100 px-3 py-1 font-bold text-green-800">
                                                 <Zap size={14} /> {p.capacity}
                                             </span>
                                         </div>
@@ -280,7 +280,7 @@ function Projects() {
                                 href={MESSENGER_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="mt-6 inline-block rounded-full bg-yellow-400 px-10 py-3 font-bold text-green-950 transition hover:bg-yellow-300"
+                                className="mt-6 inline-block rounded-full bg-white px-10 py-3 font-bold text-green-800 transition hover:bg-green-100"
                             >
                                 Message Us Now
                             </a>
