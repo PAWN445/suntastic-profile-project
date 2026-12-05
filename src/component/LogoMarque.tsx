@@ -14,20 +14,20 @@ import logo13 from "../assets/suntree.png";
 import logo14 from "../assets/yienergy.png";
 
 const logos = [
-    { src: logo1, alt: "Brand 1" },
-    { src: logo2, alt: "Brand 2" },
-    { src: logo3, alt: "Brand 3" },
-    { src: logo4, alt: "Brand 4" },
-    { src: logo5, alt: "Brand 5" },
-    { src: logo6, alt: "Brand 6" },
-    { src: logo7, alt: "Brand 7" },
-    { src: logo8, alt: "Brand 8" },
-    { src: logo9, alt: "Brand 9" },
-    { src: logo10, alt: "Brand 10" },
-    { src: logo11, alt: "Brand 11" },
-    { src: logo12, alt: "Brand 12" },
-    { src: logo13, alt: "Brand 13" },
-    { src: logo14, alt: "Brand 14" },
+    { src: logo1, alt: "Canadian Solar" },
+    { src: logo2, alt: "CNC Electric" },
+    { src: logo3, alt: "CST Energy" },
+    { src: logo4, alt: "Deye" },
+    { src: logo5, alt: "Dyness" },
+    { src: logo6, alt: "FEEO" },
+    { src: logo7, alt: "LVTopsun" },
+    { src: logo8, alt: "MPower" },
+    { src: logo9, alt: "Seraphim" },
+    { src: logo10, alt: "Solis" },
+    { src: logo11, alt: "SRNE" },
+    { src: logo12, alt: "Suness" },
+    { src: logo13, alt: "Suntree" },
+    { src: logo14, alt: "Yinergy" },
 ];
 
 type Props = {
@@ -42,7 +42,7 @@ function LogoMarquee({ title = "Our Trusted Brands" }: Props) {
                     from { transform: translateX(0); }
                     to { transform: translateX(-100%); }
                 }
-                .logo-track { animation: logo-scroll 25s linear infinite; }
+                .logo-track { animation: logo-scroll 35s linear infinite; }
                 .logo-marquee:hover .logo-track { animation-play-state: paused; }
                 @media (prefers-reduced-motion: reduce) {
                     .logo-track { animation: none; }
@@ -60,12 +60,17 @@ function LogoMarquee({ title = "Our Trusted Brands" }: Props) {
                         className="logo-track flex min-w-full shrink-0 items-center justify-around"
                     >
                         {logos.map((logo) => (
-                            <img
+                            // Pare-parehong kahon para sa bawat logo
+                            <div
                                 key={logo.alt}
-                                src={logo.src}
-                                alt={logo.alt}
-                                className="mx-8 h-12 w-auto shrink-0 object-contain md:h-16"
-                            />
+                                className="mx-6 flex h-14 w-32 shrink-0 items-center justify-center md:h-16 md:w-44"
+                            >
+                                <img
+                                    src={logo.src}
+                                    alt={logo.alt}
+                                    className="h-full w-full object-contain"
+                                />
+                            </div>
                         ))}
                     </div>
                 ))}
