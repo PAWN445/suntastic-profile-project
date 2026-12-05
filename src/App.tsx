@@ -12,7 +12,6 @@ import Blogs from './component/Blogs'
 import Faqs from './component/Faqs'
 import ContactUs from './component/ContactUs'
 import FreeQuotes from './component/FreeQuote'
-import LogoMarque from './component/LogoMarque'
 
 function App() {
 
@@ -31,7 +30,6 @@ function App() {
         <Route path="/faqs" element={<Faqs />} />
         <Route path="/contact" element={<ContactUs />} />
         <Route path="/free-quote" element={<FreeQuotes />} />
-        <Route path="/LogoMarque" element={<LogoMarque />} />
       </Routes>
 
     </>
