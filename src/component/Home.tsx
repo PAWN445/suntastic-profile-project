@@ -134,16 +134,16 @@ function calculate(){
         
         <div className=" text-center grid grid-cols-1 sm:grid-cols-3 bg-green-700 gap-2 my-4 p-5 text-white rounded-xl">
             <div className="">
-                <h1 className="font-black text-2xl">5+</h1><br/>
-                <h3 className="font-medium text-base">Successful<br/> Installations</h3>
+                <h1 className="font-black text-2xl">FREE</h1><br/>
+                <h3 className="font-medium text-base">Site Visit<br/>Ocular site assessment</h3>
             </div>
             <div className="flex-col">
-                <h1 className="font-black text-2xl">6kwp</h1><br/>
-                <h3 className="font-medium text-base">Solar<br/> Installations</h3>
+                <h1 className="font-black text-2xl">CUSTOM</h1><br/>
+                <h3 className="font-medium text-base">Solar Solutions<br/> Tailored energy systems</h3>
             </div>
             <div className="flex-row">
-                <h1 className="font-black text-2xl">130GWH+</h1><br/>
-                <h3 className="font-medium text-base">Electricity<br/>Generated</h3>
+                <h1 className="font-black text-2xl">CARE</h1><br/>
+                <h3 className="font-medium text-base">After-Sales<br/>Ongoing customer support</h3>
             </div>
         </div>
         </div>
