@@ -127,6 +127,7 @@ function calculate(){
             </div>
     </div>
     <LogoMarque title="Our Trusted Brands" />
+
     <div className="relative flex w-full flex-col items-center justify-around gap-8 overflow-hidden bg-stone-50 px-6 py-10 lg:flex-row">
         <div className="w-full max-w-xl">
             <h1 className="text-green-700 font-bold py-4">Our Vision</h1>
@@ -185,7 +186,6 @@ function calculate(){
     <OurProducts />
     <InstallationProcess />
 
-<br/>
 
       <div className="relative flex justify-center items-center overflow-hidden min-h-200 w-full my-8 px-4 py-10">
         <img className="absolute inset-0 w-full h-full object-cover" src={industrial} alt="background calculator" />
