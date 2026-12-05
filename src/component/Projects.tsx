@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import Footer from "./Footer";
 import promoImage from "../assets/nopromo.png";
-import logo from "../assets/facebook-bg-png.png";
 import residential from "../assets/residential.jpg";
 import image3 from "../assets/image3.jpg";
 import ian from "../assets/ian.jpg";
