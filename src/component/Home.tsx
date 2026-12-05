@@ -58,13 +58,13 @@ const services = [
     },
     {
         title: "Maintenance",
-            image: image4,
+            image: boysimage,
             description:
                 "Regular upkeep and repair for peak system efficiency.",
     },
     {
         title: "Energy Audit",
-            image: boysimage,
+            image: image4,
             description:
                 "Assess your energy usage and recommend the right solar solution.",
     },
