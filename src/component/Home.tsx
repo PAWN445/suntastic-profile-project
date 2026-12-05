@@ -17,6 +17,7 @@ import OurProducts from './OurProducts';
 import InstallationProcess from './InstallationProcess';
 import FeaturedProjects from "./FeatureProject";
 import boysimage from "../assets/boys.png";
+import LogoMarque from "./LogoMarque";
 
 
 const services = [
@@ -125,6 +126,7 @@ function calculate(){
             </div>
             </div>
     </div>
+    <LogoMarque title="Our Trusted Brands" />
     <div className="relative flex w-full flex-col items-center justify-around gap-8 overflow-hidden bg-stone-50 px-6 py-10 lg:flex-row">
         <div className="w-full max-w-xl">
             <h1 className="text-green-700 font-bold py-4">Our Vision</h1>
