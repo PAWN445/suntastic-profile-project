@@ -12,7 +12,7 @@ import logo10 from "../assets/solis.png";
 import logo11 from "../assets/srne.png";
 import logo12 from "../assets/suness.png";
 import logo13 from "../assets/suntree.png";
-import logo14 from "../assets/yinergy.png";
+import logo14 from "../assets/yienergy.png";
 
 const logos = [
     { src: logo1, alt: "Brand 1" },
