@@ -1,4 +1,4 @@
-// Palitan ang mga ito ng totoong logo files mo sa src/assets/logos/
+
 import logo1 from "../assets/canadian.png";
 import logo2 from "../assets/cnc.png";
 import logo3 from "../assets/cst-energy.png";
