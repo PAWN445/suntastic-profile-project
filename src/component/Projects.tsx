@@ -15,6 +15,9 @@ import atevi from "../assets/ate-vi1.jpg";
 import atevi2 from "../assets/atevi2.jpg";
 import image4 from "../assets/4.jpeg";
 import boysimage from "../assets/boys.png";
+import congress1 from "../assets/congress1.jpg";
+import congress2 from "../assets/congress2.jpg";
+import congress3 from "../assets/congress3.jpg";
 
 const MESSENGER_URL = "https://m.me/SuntasticsolarCo/";
 
@@ -66,7 +69,7 @@ const projects: Project[] = [
         id: 5,
         title: "Bulacan",
         category: "Residential",
-        location: "Caloocan City",
+        location: "Meycauayan City",
         capacity: "6 kW",
         images: [bulacan, bulacan2],
     },
@@ -77,6 +80,14 @@ const projects: Project[] = [
         location: "Caloocan City",
         capacity: "16 kW",
         images: [atevi, atevi2],
+    },
+    {
+        id: 7,
+        title: "Congress Village",
+        category: "Residential",
+        location: "Caloocan City",
+        capacity: "6 kW",
+        images: [congress1, congress2, congress3],
     },
 ];
 
