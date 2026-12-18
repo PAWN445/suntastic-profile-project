@@ -11,7 +11,7 @@ import ianairshot from "../assets/ianairshot.jpg";
 import residential from "../assets/residential.jpg";
 import commercial from "../assets/commercial.jpg";
 import industrial from "../assets/industrial.jpg";
-import testimonial from "../assets/forbg.jpeg";
+//import testimonial from "../assets/forbg.jpeg";
 import image4 from "../assets/4.jpeg";
 import boysimage from "../assets/boys.png";
 
