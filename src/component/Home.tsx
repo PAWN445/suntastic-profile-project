@@ -1,3 +1,7 @@
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import { Star, ArrowUpRight, ArrowRight, Calculator, MessageCircle } from "lucide-react";
+
 import heroImage from "../assets/commercial.jpg";
 import image1 from "../assets/image1.jpg";
 import image2 from "../assets/ate-vi1.jpg";
@@ -9,271 +13,409 @@ import commercial from "../assets/commercial.jpg";
 import industrial from "../assets/industrial.jpg";
 import testimonial from "../assets/forbg.jpeg";
 import image4 from "../assets/4.jpeg";
-import Footer from "./Footer";
-import { Star } from 'lucide-react';
-import {useState } from 'react';
-import { Link } from 'react-router-dom'
-import OurProducts from './OurProducts';
-import InstallationProcess from './InstallationProcess';
-import FeaturedProjects from "./FeatureProject";
 import boysimage from "../assets/boys.png";
+
+import Footer from "./Footer";
+import OurProducts from "./OurProducts";
+import InstallationProcess from "./InstallationProcess";
+import FeaturedProjects from "./FeatureProject";
 import LogoMarque from "./LogoMarque";
 
-
 const services = [
-    {
-        title: "Residential Solar",
-        image: residential,
-        description:
-            "Rooftop solar for homes, reducing electricity bills and carbon footprint while increasing energy independence.",
-    },
-    {
-        title: "Commercial Solar",
-        image: commercial,
-        description:
-            "Solar systems for offices, malls and businesses.",
-    },
-    {
-        title: "Industrial Solar",
-        image: industrial,
-        description:
-            "Large-scale installations for factories and plants.",
-    },
-    {
-        title: "Hybrid Systems",
-        image: ianairshot,
-        description:
-            "Solar + battery for continuous, reliable power supply.",
-    },
-    {
-        title: "Off Grid",
-        image: image2,
-        description:
-            "Standalone solar for remote areas without grid access.",
-    },
-    {
-        title: "Grid Tie",
-        image: ian,
-        description:
-            "Connect to the utility grid and sell surplus energy back.",
-    },
-    {
-        title: "Maintenance",
-            image: boysimage,
-            description:
-                "Regular upkeep and repair for peak system efficiency.",
-    },
-    {
-        title: "Energy Audit",
-            image: image4,
-            description:
-                "Assess your energy usage and recommend the right solar solution.",
-    },
+  {
+    number: "01",
+    title: "Residential Solar",
+    image: residential,
+    description:
+      "Rooftop solar for homes, reducing electricity bills and carbon footprint while increasing energy independence.",
+  },
+  {
+    number: "02",
+    title: "Commercial Solar",
+    image: commercial,
+    description: "Solar systems tailored for offices, malls, and growing businesses.",
+  },
+  {
+    number: "03",
+    title: "Industrial Solar",
+    image: industrial,
+    description: "Large-scale installations engineered for factories and manufacturing plants.",
+  },
+  {
+    number: "04",
+    title: "Hybrid Systems",
+    image: ianairshot,
+    description: "Solar paired with battery storage for continuous, reliable power supply.",
+  },
+  {
+    number: "05",
+    title: "Off-Grid",
+    image: image2,
+    description: "Standalone solar solutions for remote areas without utility grid access.",
+  },
+  {
+    number: "06",
+    title: "Grid-Tie",
+    image: ian,
+    description: "Connect to the utility grid and export surplus energy via net metering.",
+  },
+  {
+    number: "07",
+    title: "Maintenance",
+    image: boysimage,
+    description: "Scheduled cleaning, inspection, and repair for peak system efficiency.",
+  },
+  {
+    number: "08",
+    title: "Energy Audit",
+    image: image4,
+    description: "Comprehensive usage assessment to recommend the right solar setup.",
+  },
 ];
 
 const MESSENGER_URL = "https://m.me/SuntasticsolarCo/";
 
-function Home(){
-        const [bill, setBill] = useState("");
-   const [cal, setCal] = useState<number>(0);
-   const [totalPanels, setTotalPanels] = useState<number>(0);
-      const [totalSave, setTotalSave] = useState<number>(0);
+function Home() {
+  const [bill, setBill] = useState("");
+  const [cal, setCal] = useState<number>(0);
+  const [totalPanels, setTotalPanels] = useState<number>(0);
+  const [totalSave, setTotalSave] = useState<number>(0);
 
-function calculate(){
-    let electricBill = parseFloat(bill);
-    let rate = 15;
-    let monthlyKwh = electricBill / rate;
-    let days = 30;
-    let peakHours = 4.5;
-    let dailyKwh = monthlyKwh / days;
-    let systemSize = dailyKwh / peakHours;
-    let systemSizeWatts = systemSize * 1000;
+  function calculate() {
+    const electricBill = parseFloat(bill);
+    if (isNaN(electricBill) || electricBill <= 0) {
+      setCal(0);
+      setTotalPanels(0);
+      setTotalSave(0);
+      return;
+    }
 
-    let panelWatts = 660;
-    let qtyPanels = systemSizeWatts / panelWatts;
+    const rate = 15;
+    const monthlyKwh = electricBill / rate;
+    const days = 30;
+    const peakHours = 4.5;
+    const dailyKwh = monthlyKwh / days;
+    const systemSize = dailyKwh / peakHours;
+    const systemSizeWatts = systemSize * 1000;
 
-    let savings = 0.5;
-    let monthlySave = electricBill * savings;
+    const panelWatts = 660;
+    const qtyPanels = systemSizeWatts / panelWatts;
 
-    const average =  Math.round(systemSize);
-    const totalPanels = Math.round(qtyPanels);
-    const estimatedMonthlySave = monthlySave;
+    const savings = 0.5;
+    const monthlySave = electricBill * savings;
 
-    setCal(average);
-    setTotalPanels(totalPanels);
-    setTotalSave(estimatedMonthlySave);
+    setCal(Math.round(systemSize));
+    setTotalPanels(Math.round(qtyPanels));
+    setTotalSave(Math.round(monthlySave));
+  }
 
-  
-
-}
-    return(
-<>
-    <div className="relative overflow-hidden min-h-screen lg:h-250 w-full">
+  return (
+    <div className="bg-[#F9F9F7] text-[#1A1A1A] selection:bg-[#1A1A1A] selection:text-[#F9F9F7]">
+      {/* 1. HERO SECTION */}
+      <section className="relative flex min-h-[92vh] w-full flex-col justify-end overflow-hidden bg-[#1A1A1A] px-6 pb-16 pt-32 md:px-12 lg:px-20">
         <img
-            className="absolute inset-0 h-full w-full object-cover"
-            src={heroImage}
-            alt="Solar panel installation ng Suntastic Solar Corp"
-            fetchPriority="high"
+          className="absolute inset-0 h-full w-full object-cover opacity-55"
+          src={heroImage}
+          alt="Solar panel installation ng Suntastic Solar Corp"
+          fetchPriority="high"
         />
-            <div className="absolute inset-0 bg-black/60" />
-            
-            <div className="relative min-h-screen lg:min-h-0 lg:h-full z-10 flex flex-col justify-center items-center text-center px-4">
-            <h1 className="text-3xl md:text-5xl font-bold text-white mb-4">SUNTASTIC SOLAR CORP</h1>
-            <p className="text-lg md:text-2xl font-regular text-white mb-4">Empowering Your Future with <span className="text-green-500">Clean Energy.</span></p>
-            <div className="flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row">
-                 <button onClick={() => window.location.href = '/contact'} className="bg-green-700 text-white py-2 px-10 rounded-full transition duration-300">Free Consultation</button>
-                 <button onClick={() => window.location.href = '/contact'} className="bg-white text-green-700 py-2 px-10 rounded-full border border-green-700 transition duration-300">Free Ocular Site Visit</button>
-            </div>
-            </div>
-    </div>
-    <LogoMarque title="Our Trusted Brands" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/20" />
 
-    <div className="relative flex w-full flex-col items-center justify-around gap-8 overflow-hidden bg-stone-50 px-6 py-10 lg:flex-row">
-        <div className="w-full max-w-xl">
-            <h1 className="text-green-700 font-bold py-4">Our Vision</h1>
-            <h1 className="text-3xl md:text-5xl font-bold mb-4 py-4">Solar to Every Filipino</h1>
-            <p className="py-4">Suntastic Solar Corporation provides innovative solar energy solutions for residential, commercial, and industrial applications across the Philippines.</p>
-        <button className="bg-green-700 py-2 px-10 rounded text-white">Message Us Now</button>
-        
-        <div className=" text-center grid grid-cols-1 sm:grid-cols-3 bg-green-700 gap-2 my-4 p-5 text-white rounded-xl">
-            <div className="">
-                <h1 className="font-black text-2xl">FREE</h1><br/>
-                <h3 className="font-medium text-base">Site Visit<br/>Ocular site assessment</h3>
-            </div>
-            <div className="flex-col">
-                <h1 className="font-black text-2xl">CUSTOM</h1><br/>
-                <h3 className="font-medium text-base">Solar Solutions<br/> Tailored energy systems</h3>
-            </div>
-            <div className="flex-row">
-                <h1 className="font-black text-2xl">CARE</h1><br/>
-                <h3 className="font-medium text-base">After-Sales<br/>Ongoing customer support</h3>
-            </div>
-        </div>
-        </div>
-        <div className="relative hidden h-125 w-150 shrink-0 lg:block">
-                <div className="absolute top-0 left-0 w-[320px] h-70 rounded-xl border-2 border-yellow-500 overflow-hidden shadow-xl -rotate-3 z-10 mt-10">
-                    <img className="w-full h-full object-cover" src={image1} alt="image-1" />
-                </div>
-                <div className="absolute top-15 right-0 w-75 h-65 rounded-xl border-2 border-yellow-500 overflow-hidden shadow-xl rotate-2 z-20">
-                    <img className="w-full h-full object-cover" src={image2} alt="image-2" />
-                </div>
-                <div className="absolute bottom-0 left-15 w-85 h-60 rounded-xl border-2 border-yellow-500 overflow-hidden shadow-xl -rotate-1 z-30">
-                    <img className="w-full h-full object-cover" src={image3} alt="image-3" />
-                </div>
-        </div>
-    </div>
+        <div className="relative z-10 mx-auto w-full max-w-7xl">
+          <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-amber-400">
+            Suntastic Solar Corp &mdash; Philippines
+          </p>
+          <h1 className="max-w-4xl text-4xl font-light leading-[1.1] tracking-tight text-white md:text-6xl lg:text-7xl">
+            Empowering your future with{" "}
+            <span className="font-normal italic text-emerald-400">clean energy.</span>
+          </h1>
+          <p className="mt-6 max-w-xl text-base font-light leading-relaxed text-white/80 md:text-lg">
+            Architectural-grade solar installations for Filipino homes, businesses, and industrial facilities.
+          </p>
 
-    <section className="w-full bg-white text-center my-8 px-6 py-8">
-        <h1 className="text-2xl font-black p-4">Here's what we can do for you</h1>
-        <hr id="guhit" className="w-20 mx-auto mb-4"/>
-        <p className="max-w-3xl mx-auto">We offer a range of services to get you set up with solar, including installation, net metering assistance,
-        and ongoing cleaning and maintenance. Let us take care of the details, so you can enjoy the benefits of
-        renewable energy. Contact us today to learn more.</p>
+          <div className="mt-10 flex flex-wrap items-center gap-4">
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-medium text-[#1A1A1A] transition hover:bg-emerald-500 hover:text-white"
+            >
+              Free Consultation
+              <ArrowUpRight className="h-4 w-4" />
+            </Link>
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition hover:border-white hover:bg-white/15"
+            >
+              Free Ocular Site Visit
+            </Link>
+          </div>
+        </div>
+      </section>
 
-        <div className="mx-auto mt-10 grid max-w-7xl gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      {/* 2. LOGO MARQUEE */}
+      <div className="border-b border-[#E5E7EB] bg-white">
+        <LogoMarque title="Our Trusted Brands" />
+      </div>
+
+      {/* 3. VISION & PILLARS */}
+      <section className="mx-auto max-w-7xl px-6 py-24 md:px-12 lg:px-20">
+        <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-12">
+          {/* Left Content */}
+          <div className="lg:col-span-6">
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-emerald-700">
+              Our Vision
+            </p>
+            <h2 className="mt-3 text-3xl font-light tracking-tight text-[#1A1A1A] md:text-5xl">
+              Solar to Every Filipino
+            </h2>
+            <p className="mt-6 max-w-lg text-base leading-relaxed text-neutral-600">
+              Suntastic Solar Corporation provides innovative solar energy solutions for residential,
+              commercial, and industrial applications across the Philippines.
+            </p>
+
+            <a
+              href={MESSENGER_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex items-center gap-2 border-b border-[#1A1A1A] pb-1 text-sm font-medium text-[#1A1A1A] transition hover:border-emerald-700 hover:text-emerald-700"
+            >
+              Message Us Now
+              <ArrowRight className="h-4 w-4" />
+            </a>
+
+            {/* Minimalist Pillars */}
+            <div className="mt-12 grid grid-cols-1 gap-6 border-t border-[#E5E7EB] pt-8 sm:grid-cols-3">
+              <div>
+                <p className="text-lg font-medium tracking-tight text-[#1A1A1A]">FREE</p>
+                <p className="mt-1 text-xs leading-relaxed text-neutral-500">
+                  Ocular site visit &amp; initial assessment
+                </p>
+              </div>
+              <div>
+                <p className="text-lg font-medium tracking-tight text-[#1A1A1A]">CUSTOM</p>
+                <p className="mt-1 text-xs leading-relaxed text-neutral-500">
+                  Tailored solar energy systems
+                </p>
+              </div>
+              <div>
+                <p className="text-lg font-medium tracking-tight text-[#1A1A1A]">CARE</p>
+                <p className="mt-1 text-xs leading-relaxed text-neutral-500">
+                  Ongoing after-sales support
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Architectural Image Grid */}
+          <div className="grid grid-cols-2 gap-4 lg:col-span-6">
+            <div className="col-span-2 aspect-[16/10] overflow-hidden rounded-lg bg-neutral-200">
+              <img
+                src={image1}
+                alt="Solar installation overview"
+                className="h-full w-full object-cover transition duration-700 hover:scale-105"
+              />
+            </div>
+            <div className="aspect-[4/3] overflow-hidden rounded-lg bg-neutral-200">
+              <img
+                src={image2}
+                alt="Solar project detail"
+                className="h-full w-full object-cover transition duration-700 hover:scale-105"
+              />
+            </div>
+            <div className="aspect-[4/3] overflow-hidden rounded-lg bg-neutral-200">
+              <img
+                src={image3}
+                alt="Completed rooftop solar"
+                className="h-full w-full object-cover transition duration-700 hover:scale-105"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. SERVICES SECTION */}
+      <section className="border-t border-[#E5E7EB] bg-white px-6 py-24 md:px-12 lg:px-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="flex flex-col justify-between gap-6 border-b border-[#E5E7EB] pb-12 md:flex-row md:items-end">
+            <div className="max-w-2xl">
+              <p className="text-xs font-medium uppercase tracking-[0.2em] text-amber-600">
+                Services
+              </p>
+              <h2 className="mt-3 text-3xl font-light tracking-tight text-[#1A1A1A] md:text-5xl">
+                Here&apos;s what we can do for you
+              </h2>
+            </div>
+            <p className="max-w-md text-sm leading-relaxed text-neutral-600">
+              From installation and net metering assistance to ongoing cleaning and maintenance—we
+              handle the details so you can enjoy reliable renewable energy.
+            </p>
+          </div>
+
+          <div className="mt-14 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((service) => (
-                <div key={service.title} className="flex flex-col text-start">
-                    <img className="h-72 w-full rounded-xl object-cover" src={service.image} alt={service.title} loading="lazy" />
-                    <h2 className="mt-4 font-bold text-2xl text-gray-900">{service.title}</h2>
-                    <p className="py-2">{service.description}</p>
-                    <Link to="/contact" className="mt-auto self-start bg-green-700 hover:bg-green-800 py-2 px-10 rounded-xl text-white">
-                        Learn More
-                    </Link>
+              <div key={service.title} className="group flex flex-col">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-neutral-100">
+                  <img
+                    className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                    src={service.image}
+                    alt={service.title}
+                    loading="lazy"
+                  />
                 </div>
+                <div className="mt-5 flex items-baseline justify-between gap-2">
+                  <h3 className="text-lg font-medium text-[#1A1A1A]">{service.title}</h3>
+                  <span className="text-xs font-mono text-neutral-400">{service.number}</span>
+                </div>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-neutral-600">
+                  {service.description}
+                </p>
+                <Link
+                  to="/contact"
+                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-[#1A1A1A] transition hover:text-emerald-700"
+                >
+                  Learn More
+                  <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </Link>
+              </div>
             ))}
+          </div>
         </div>
-    </section>
-    <OurProducts />
-    <InstallationProcess />
+      </section>
 
+      {/* 5. EXISTING COMPONENTS */}
+      <OurProducts />
+      <InstallationProcess />
 
-      <div className="relative flex justify-center items-center overflow-hidden min-h-200 w-full my-8 px-4 py-10">
-        <img className="absolute inset-0 w-full h-full object-cover" src={industrial} alt="background calculator" />
-        <div className="absolute inset-0 bg-black/60" />
-
-        {/* Cards container — flex row, side by side */}
-        <div className="relative z-10 flex w-full max-w-7xl flex-col items-center justify-center gap-6 lg:flex-row">
-
-          {/* Left Card */}
-          <div className="bg-white flex w-full max-w-120 flex-col rounded-2xl p-6">
-            <h2>Average Electric Bill</h2>
-            <input className="border mt-2 p-2 rounded-xl" type="text" value={bill} onChange={(e) => setBill(e.target.value)} placeholder="Type Electric bill here" />
-            <button className="bg-green-800 rounded-xl p-1.5 text-white mt-2" onClick={calculate}>Calculate</button>
-            <div className="flex flex-row justify-center gap-4 py-6 sm:px-6 w-full">
-            <div className="flex w-full min-w-0 flex-col gap-2 text-center">
-                <h1 className="text-2xl font-bold">#BawasBill</h1>
-                <p>System Size</p>
-                <input className="border-gray-600 bg-gray-200 rounded p-2 w-full min-w-0" type="text" value={cal} disabled />
-                <p>Number of Panels</p>
-                <input className="border-gray-600 bg-gray-200 rounded p-2 w-full min-w-0" type="text" value={totalPanels} disabled />
-                <p>Estimated monthly savings*</p>
-                <input className="border-gray-600 bg-gray-200 rounded p-2 w-full min-w-0" type="text" value={totalSave} disabled />
+      {/* 6. SOLAR CALCULATOR & FINANCING */}
+      <section className="relative overflow-hidden bg-[#141414] px-6 py-24 text-white md:px-12 lg:px-20">
+        <img
+          className="absolute inset-0 h-full w-full object-cover opacity-20"
+          src={industrial}
+          alt="background calculator"
+        />
+        <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-12">
+          {/* Left: Calculator Card */}
+          <div className="rounded-xl border border-white/10 bg-[#1A1A1A]/90 p-8 backdrop-blur-md lg:col-span-5">
+            <div className="flex items-center gap-2 text-amber-400">
+              <Calculator className="h-4 w-4" />
+              <span className="text-xs font-medium uppercase tracking-[0.2em]">#BawasBill</span>
             </div>
+            <h3 className="mt-2 text-2xl font-light tracking-tight">Estimate your solar setup</h3>
+
+            <div className="mt-6">
+              <label
+                htmlFor="electric-bill"
+                className="block text-xs uppercase tracking-wider text-neutral-400"
+              >
+                Average Monthly Electric Bill (PHP)
+              </label>
+              <div className="mt-2 flex gap-2">
+                <input
+                  id="electric-bill"
+                  className="w-full rounded-md border border-white/15 bg-black/40 px-4 py-3 text-sm text-white placeholder-neutral-500 outline-none transition focus:border-emerald-500"
+                  type="number"
+                  min="0"
+                  value={bill}
+                  onChange={(e) => setBill(e.target.value)}
+                  placeholder="e.g. 10000"
+                />
+                <button
+                  onClick={calculate}
+                  className="shrink-0 rounded-md bg-emerald-600 px-6 py-3 text-sm font-medium text-white transition hover:bg-emerald-500"
+                >
+                  Calculate
+                </button>
+              </div>
             </div>
+
+            <div className="mt-8 grid grid-cols-3 gap-4 border-t border-white/10 pt-6">
+              <div>
+                <p className="text-[11px] uppercase tracking-wider text-neutral-400">System Size</p>
+                <p className="mt-1 text-2xl font-light text-white">
+                  {cal} <span className="text-xs text-neutral-400">kW</span>
+                </p>
+              </div>
+              <div>
+                <p className="text-[11px] uppercase tracking-wider text-neutral-400">Panels</p>
+                <p className="mt-1 text-2xl font-light text-white">
+                  {totalPanels} <span className="text-xs text-neutral-400">pcs</span>
+                </p>
+              </div>
+              <div>
+                <p className="text-[11px] uppercase tracking-wider text-neutral-400">Est. Savings</p>
+                <p className="mt-1 text-2xl font-light text-emerald-400">
+                  ₱{totalSave.toLocaleString()}
+                </p>
+              </div>
+            </div>
+            <p className="mt-4 text-[11px] text-neutral-500">
+              *Estimates are based on average ₱15/kWh rate and 660W panel sizing.
+            </p>
           </div>
 
-          {/* Right Card */}
-          <div className="flex w-full max-w-200 flex-col rounded-2xl sm:p-6 text-white justify-center gap-6">
-            <h1 className="font-bold text-3xl md:text-5xl"><span className="text-green-700">Install</span> <span className="text-yellow-500">Now!!</span><br/><span> Pay Later Soon</span></h1>
-            <p>We’ve partnered with the top banks and trusted financing institutions in the Philippines. We want to make solar energy be more accessible to every Filipino by offering various payment schemes and financing options.</p>
-                  <a href={MESSENGER_URL} target="_blank" rel="noopener noreferrer" className="block text-center bg-green-800 rounded-xl p-2 text-white mt-2 w-full max-w-80">Message Us Now</a>
+          {/* Right: Financing Pitch */}
+          <div className="lg:col-span-7 lg:pl-10">
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-emerald-400">
+              Flexible Financing
+            </p>
+            <h2 className="mt-4 text-4xl font-light leading-tight tracking-tight md:text-6xl">
+              Install Now, <br />
+              <span className="text-amber-400">Pay Later Soon.</span>
+            </h2>
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-neutral-300">
+              We&apos;ve partnered with top banks and trusted financing institutions in the
+              Philippines to make solar energy accessible through flexible payment schemes.
+            </p>
+            <a
+              href={MESSENGER_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-medium text-[#1A1A1A] transition hover:bg-emerald-500 hover:text-white"
+            >
+              <MessageCircle className="h-4 w-4" />
+              Message Us Now
+            </a>
           </div>
-
         </div>
-      </div>
+      </section>
+
+      {/* 7. FEATURED PROJECTS */}
       <FeaturedProjects />
-      <div className="relative flex w-full flex-col overflow-hidden pb-10">
-        <img className="absolute inset-0 h-full w-full scale-105 object-cover blur-sm" src={testimonial} alt="testimonialbackground" />
-        <div className="absolute inset-0 bg-black/60" />
-        <h1 className="relative z-10 text-white text-center font-bold text-2xl md:text-4xl px-4 py-12 md:py-20">What our customers say about us</h1>
-        
-        <div className="relative z-10 flex flex-col md:flex-row justify-around text-white text-center py-6 items-center gap-8">
-          <div className="w-full max-w-120 px-4 text-balance">
-            <div className="flex flex-row justify-center gap-2 pb-1">
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-            </div>
-            <h6>The whole package is highly recommended! This includes panels, inverter, cabling and even the efficient manpower. The system was also explained clearly and supported by FAQ’s for our reference. Satisfied customer!</h6>
-          <p className="font-bold">Karl<br/>Caloocan City</p>
-          </div>
-          {/*
-          <div className="w-120 text-balance">
-            <div className="flex flex-row justify-center gap-2 pb-1">
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-            </div>
-            <h6>We have decided to join the Green Bandwagon. Go Green, GoSolar!
-                Fast and efficient service. Ready to respond to all queries issues and concerns were readily attended to. Thank you GoSolar Philippines</h6>
-                <p className="font-bold">Mimi Detabali<br/>Dasmariñas City, Cavite</p>
-          </div>
-          <div className="w-120 text-balance">
-            <div className="flex flex-row justify-center gap-2 pb-1">
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-              <Star className="w-6 h-6 text-yellow-400 fill-yellow-400"/>
-            </div>
-            <h6>
-              I have mine installed last October 4, 2021 (5.4kWp Hybrid Solar setup). They did it in one day. Very fast and efficient installation. 
-              Big thanks to the crew, Technical Engineers and to Boss Drew.Great aftermarket service! 👍
-            </h6>
-            <p className="font-bold">Bobby Gasmen<br/>Parañaque City</p>
-          </div>
-          */}
-        </div>
-          <a href={MESSENGER_URL} target="_blank" rel="noopener noreferrer" className="relative z-10 w-50 mx-auto bg-green-700 text-white p-4 rounded-xl">Message us now</a>
-      </div>
 
+      {/* 8. TESTIMONIALS */}
+      <section className="relative border-t border-[#E5E7EB] bg-[#F9F9F7] px-6 py-24 md:px-12 lg:px-20">
+        <div className="mx-auto max-w-4xl text-center">
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-neutral-500">
+            Client Stories
+          </p>
+          <div className="mt-6 flex justify-center gap-1">
+            {[...Array(5)].map((_, i) => (
+              <Star key={i} className="h-4 w-4 fill-amber-500 text-amber-500" />
+            ))}
+          </div>
+          <blockquote className="mt-8 text-2xl font-light leading-relaxed text-[#1A1A1A] md:text-3xl">
+            &ldquo;The whole package is highly recommended! This includes panels, inverter,
+            cabling and even the efficient manpower. The system was also explained clearly and
+            supported by FAQs for our reference. Satisfied customer!&rdquo;
+          </blockquote>
+          <p className="mt-8 text-sm font-medium text-[#1A1A1A]">Karl</p>
+          <p className="text-xs uppercase tracking-widest text-neutral-500">Caloocan City</p>
+
+          <a
+            href={MESSENGER_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-10 inline-flex items-center gap-2 rounded-full border border-[#1A1A1A] px-8 py-3 text-sm font-medium text-[#1A1A1A] transition hover:bg-[#1A1A1A] hover:text-white"
+          >
+            Start Your Solar Journey
+            <ArrowUpRight className="h-4 w-4" />
+          </a>
+        </div>
+      </section>
+
+      {/* 9. FOOTER */}
       <Footer />
-</>
-    );
+    </div>
+  );
 }
 
-export default Home
+export default Home;
