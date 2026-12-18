@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { FaFacebookF, FaTiktok } from 'react-icons/fa6';
-import logo from '../assets/facebook-bg-png.png';
+import logo from '../assets/suntastic-logo.png';
 
 const socials = [
   { label: 'Facebook', icon: FaFacebookF, url: 'https://www.facebook.com/SuntasticsolarCo' },
