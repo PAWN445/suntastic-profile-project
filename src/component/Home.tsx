@@ -119,7 +119,7 @@ function Home() {
           alt="Solar panel installation ng Suntastic Solar Corp"
           fetchPriority="high"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/20" />
+        <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/30 to-black/20" />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl">
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-amber-400">
@@ -207,21 +207,21 @@ function Home() {
 
           {/* Right Architectural Image Grid */}
           <div className="grid grid-cols-2 gap-4 lg:col-span-6">
-            <div className="col-span-2 aspect-[16/10] overflow-hidden rounded-lg bg-neutral-200">
+            <div className="col-span-2 aspect-16/10 overflow-hidden rounded-lg bg-neutral-200">
               <img
                 src={image1}
                 alt="Solar installation overview"
                 className="h-full w-full object-cover transition duration-700 hover:scale-105"
               />
             </div>
-            <div className="aspect-[4/3] overflow-hidden rounded-lg bg-neutral-200">
+            <div className="aspect-4/3 overflow-hidden rounded-lg bg-neutral-200">
               <img
                 src={image2}
                 alt="Solar project detail"
                 className="h-full w-full object-cover transition duration-700 hover:scale-105"
               />
             </div>
-            <div className="aspect-[4/3] overflow-hidden rounded-lg bg-neutral-200">
+            <div className="aspect-4/3 overflow-hidden rounded-lg bg-neutral-200">
               <img
                 src={image3}
                 alt="Completed rooftop solar"
@@ -253,7 +253,7 @@ function Home() {
           <div className="mt-14 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((service) => (
               <div key={service.title} className="group flex flex-col">
-                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-neutral-100">
+                <div className="relative aspect-4/3 w-full overflow-hidden rounded-md bg-neutral-100">
                   <img
                     className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                     src={service.image}
