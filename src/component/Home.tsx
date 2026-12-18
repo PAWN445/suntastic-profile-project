@@ -352,27 +352,28 @@ function Home() {
             </p>
           </div>
 
-          {/* Right: Financing Pitch */}
+          {/* Right: Savings Pitch */}
           <div className="lg:col-span-7 lg:pl-10">
             <p className="text-xs font-medium uppercase tracking-[0.2em] text-emerald-400">
-              Flexible Financing
+              Start Saving
             </p>
             <h2 className="mt-4 text-4xl font-light leading-tight tracking-tight md:text-6xl">
-              Install Now, <br />
-              <span className="text-amber-400">Pay Later Soon.</span>
+              Cut Your Bill. <br />
+              <span className="text-amber-400">Power Your Future.</span>
             </h2>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-neutral-300">
-              We&apos;ve partnered with top banks and trusted financing institutions in the
-              Philippines to make solar energy accessible through flexible payment schemes.
+              Hindi kailangang patuloy na tumaas ang electric bill mo. I-enter ang monthly bill mo
+              para makita ang estimate, tapos mag-message sa amin para sa free ocular site visit
+              at custom quote.
             </p>
             <a
-              href={MESSENGER_URL}
+              href="https://www.messenger.com/t/101486592402519"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-medium text-[#1A1A1A] transition hover:bg-emerald-500 hover:text-white"
             >
               <MessageCircle className="h-4 w-4" />
-              Message Us Now
+              Get a Free Quote
             </a>
           </div>
         </div>
