@@ -1,7 +1,7 @@
 import { useState, type ChangeEvent, type FormEvent } from 'react';
 import { Mail, Phone, MapPin, MessageCircle, ArrowUpRight, Send } from 'lucide-react';
-import contactbg from "../assets/contactbg.jpg";
 import customerservice from "../assets/customer_service_management.jpg";
+import southcal from '../assets/south-cal.jpg';
 import Footer from './Footer';
 
 const MESSENGER_URL = "https://m.me/SuntasticsolarCo/";
@@ -90,7 +90,7 @@ function ContactUs() {
       <section className="relative flex min-h-[55vh] w-full flex-col justify-end overflow-hidden bg-[#1A1A1A] px-6 pb-16 pt-32 md:px-12 lg:px-20">
         <img
           className="absolute inset-0 h-full w-full object-cover opacity-45"
-          src={contactbg}
+          src={southcal}
           alt="Contact Suntastic Solar Corp"
         />
         <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/30 to-transparent" />
