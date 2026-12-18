@@ -1,4 +1,4 @@
-import image7 from '../assets/image7.jpg'
+import southcal from '../assets/south-cal.jpg'
 
 const reasons = [
     {
@@ -30,7 +30,7 @@ const reasons = [
 function WhyChooseUs(){
     return(
         <section className='relative w-full overflow-hidden mt-20 py-16 px-6'>
-            <img className='absolute inset-0 h-full w-full object-cover' src={image7} alt="Solar installation" />
+            <img className='absolute inset-0 h-full w-full object-cover' src={southcal} alt="Solar installation" />
             <div className="absolute inset-0 bg-black/70" />
 
             <div className='relative z-10 max-w-6xl mx-auto'>
