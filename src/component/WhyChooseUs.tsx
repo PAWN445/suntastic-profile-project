@@ -41,7 +41,7 @@ function WhyChooseUs() {
         src={southcal}
         alt="Suntastic Solar installation"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-[#141414]/80 via-[#141414]/70 to-[#141414]/90" />
+      <div className="absolute inset-0 bg-linear-to-b from-[#141414]/80 via-[#141414]/70 to-[#141414]/90" />
 
       <div className="relative z-10 mx-auto max-w-7xl">
         <div className="flex flex-col justify-between gap-6 border-b border-white/15 pb-12 md:flex-row md:items-end">
